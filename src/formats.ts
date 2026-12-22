@@ -108,7 +108,7 @@ const shadowStyled: Format = {
 
     const output = JSON.stringify(shadowObj, null, 2);
 
-    return fileHeader({ file } as FileHeaderArgs) + `module.exports = ${output};`;
+    return fileHeader({ file } as FileHeaderArgs) + `export default ${output};`;
   },
 };
 
