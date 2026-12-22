@@ -7,6 +7,12 @@
   "main": "index.js",
   "types": "index.d.ts",
   "type": "module",
+  "exports": {
+  ".": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+    }
+  },
   "publishConfig": {
     "access": "public"
   },
