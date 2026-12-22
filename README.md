@@ -1,31 +1,52 @@
-# astro-tokens
+# Astro Tokens Rebirth
 
-# Astro
+Independently maintained design tokens based on the original **Magnetis Astro** design system.
 
-### A design system by Magnetis 👩‍🚀
+This repository is maintained by **Pedro Almeida** as a personal fork for continued development and reuse. It is not an official Magnetis project and is not affiliated with or endorsed by Magnetis.
 
-[![Build Status](https://travis-ci.org/magnetis/astro-tokens.svg?branch=main)](https://travis-ci.org/magnetis/astro-tokens)
+## Project origin and attribution
 
-## Table of contents
+Astro Tokens Rebirth is a fork of [Magnetis Astro Tokens](https://github.com/magnetis/astro-tokens), originally created for the Astro design system at Magnetis. The original project and its foundational work are credited to **Magnetis and its original contributors**. This fork preserves that history while being independently maintained.
 
-- [Introduction](#introduction)
-- [Contact us](#contact-us)
-- [Committing](#committing)
+The original Astro Tokens package provided default tokens for Astro Native and projects based on the Astro design system, supporting consistent design and development. This fork may evolve independently; compatibility with the original package is not guaranteed.
 
-## Introduction
+## Installation
 
-**Astro Tokens** is package of default tokens used in Astro Native and used in projects based on Astro to make easier the development and standardize the design system.
+Once published on npm:
 
-Astro is created by designers, developers, product managers, data analysts, data scientists, stakeholders and enthusiasts, which helps us protect the brand concepts, elevate consistency of user experience and increase the speed and efficiency of how we design and build products for our customers.
+```bash
+npm install @pedrohalmeida/astro-tokens
+```
 
-## Committing
+The package is configured to expose `index.js` and `index.d.ts`, and to include the `lib/` directory. Verify these generated artifacts before publishing. Refer to the exported files for the available tokens and import paths.
 
-We recommend you to use `yarn cz` when committing. That way, you'll be presented an interactive prompt to build out commit message. But don't worry, if you prefer to commit in any other way, our project uses CommitLint to make sure patterns are being followed.
+## Development
 
-## Contact us
+```bash
+npm ci
+npm run lint
+npm run test:ci
+npm run build
+```
 
-Found a bug? Please see if it was already reported on our [issues page](https://github.com/magnetis/astro-tokens/issues). If you can't find a matching report, you can [open a new issue](https://github.com/magnetis/astro-tokens/issues/new) including as much information as you can gather. We appreciate it!
+For interactive conventional commit messages, use `npx git-cz` if available in your local setup. Commitlint is configured as a development dependency.
 
-Any lingering questions? You can contact us at [dev@magnetis.com.br](mailto:dev@magnetis.com.br).
+## Publishing
 
-Thank you for using Astro! 🎉
+Before a release, check the build, package contents, and security audit:
+
+```bash
+npm run build
+npm audit
+npm pack --dry-run
+```
+
+After verifying the package contents and your npm publishing permissions, publish the public scoped package with `npm publish --access public`.
+
+## Issues and maintenance
+
+This fork is maintained by **Pedro Almeida**. Report bugs or propose improvements in the [Astro Tokens Rebirth issue tracker](https://github.com/pedrohamarques/astro-tokens/issues). The original Magnetis issue tracker and contact addresses are not support channels for this fork.
+
+## License
+
+Apache License 2.0, consistent with the original project's package metadata. Preserve the upstream LICENSE, copyright notices, and any applicable NOTICE file when redistributing this fork. Original authors retain attribution for their contributions; modifications to this fork are independently maintained.
