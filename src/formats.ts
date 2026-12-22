@@ -180,6 +180,15 @@ const tsPrimitiveDeclarations: Format = {
   },
 };
 
+const jsModuleFlatESM: Format = {
+  name: 'javascript/module-flat-esm',
+  formatter: ({ dictionary, file }) => {
+    const tokens = Object.fromEntries(dictionary.allTokens.map((token) => [token.name, token.value]));
+
+    return fileHeader({ file } as FileHeaderArgs) + `export default ${JSON.stringify(tokens, null, 2)};\n`;
+  },
+};
+
 export default {
   jsES6,
   tsES6Declarations,
@@ -189,4 +198,5 @@ export default {
   shadowTypes,
   tsPrimitiveDeclarations,
   tsModuleFlatDeclarations,
+  jsModuleFlatESM,
 };

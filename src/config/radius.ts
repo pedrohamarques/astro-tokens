@@ -1,7 +1,7 @@
 export default [
   {
     destination: 'radius/index.js',
-    format: 'javascript/module-flat',
+    format: 'javascript/module-flat-esm',
     filter: {
       attributes: {
         category: 'radii',

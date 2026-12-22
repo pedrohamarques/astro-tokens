@@ -1,7 +1,7 @@
 export default [
   {
     destination: 'borders/index.js',
-    format: 'javascript/module-flat',
+    format: 'javascript/module-flat-esm',
     filter: {
       attributes: {
         category: 'borders',

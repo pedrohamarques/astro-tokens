@@ -1,7 +1,7 @@
 export default [
   {
     destination: 'sizes/index.js',
-    format: 'javascript/module-flat',
+    format: 'javascript/module-flat-esm',
     filter: {
       attributes: {
         category: 'sizes',

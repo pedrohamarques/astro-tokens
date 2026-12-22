@@ -35,6 +35,7 @@ StyleDictionaryPackage.registerFormat(formats.shadowStyled);
 StyleDictionaryPackage.registerFormat(formats.shadowTypes);
 StyleDictionaryPackage.registerFormat(formats.tsPrimitiveDeclarations);
 StyleDictionaryPackage.registerFormat(formats.tsModuleFlatDeclarations);
+StyleDictionaryPackage.registerFormat(formats.jsModuleFlatESM);
 
 StyleDictionaryPackage.registerTransform(transforms.itemSubitemCamel);
 StyleDictionaryPackage.registerTransform(transforms.typeItemCamel);
