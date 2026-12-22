@@ -1,6 +1,6 @@
 /**
  * Do not edit directly
- * Generated on Fri, 29 Sep 2023 18:55:08 GMT
+ * Generated on Tue, 22 Dec 2026 12:45:21 GMT
  */
 
 export default sizes;
