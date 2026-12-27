@@ -1,3 +1,4 @@
+import { rmSync } from 'node:fs';
 import StyleDictionaryPackage from 'style-dictionary';
 
 import config from './src/config';
@@ -10,7 +11,7 @@ function getStyleDictionaryConfig() {
     platforms: {
       astro: {
         transformGroup: 'styled',
-        buildPath: 'lib/',
+        buildPath: 'dist/',
         files: [
           ...config.borders,
           ...config.colors,
@@ -47,4 +48,5 @@ StyleDictionaryPackage.registerTransformGroup({
 
 const StyleDictionary = StyleDictionaryPackage.extend(getStyleDictionaryConfig());
 
+rmSync('dist', { recursive: true, force: true });
 StyleDictionary.buildAllPlatforms();

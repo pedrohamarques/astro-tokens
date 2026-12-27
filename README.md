@@ -18,7 +18,7 @@ Once published on npm:
 npm install @pedrohalmeida/astro-tokens
 ```
 
-The package is configured to expose `index.js` and `index.d.ts`, and to include the `lib/` directory. Verify these generated artifacts before publishing. Refer to the exported files for the available tokens and import paths.
+The package is configured to expose `index.js` and `index.d.ts`, and to include the `dist/` directory. `dist/` is generated and not committed; `npm pack` and `npm publish` build it first, and `npm run test:package` checks the packed result. Refer to the exported files for the available tokens and import paths.
 
 ## Development
 
@@ -27,6 +27,7 @@ npm ci
 npm run lint
 npm run test:ci
 npm run build
+npm run test:package
 ```
 
 For interactive conventional commit messages, use `npx git-cz` if available in your local setup. Commitlint is configured as a development dependency.

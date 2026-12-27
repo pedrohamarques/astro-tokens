@@ -8,9 +8,9 @@
   "types": "index.d.ts",
   "type": "module",
   "exports": {
-  ".": {
-    "types": "./index.d.ts",
-    "import": "./index.js"
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
     }
   },
   "publishConfig": {
@@ -32,7 +32,7 @@
     "astro-tokens-rebirth"
   ],
   "files": [
-    "lib",
+    "dist",
     "index.js",
     "index.d.ts"
   ],
@@ -42,9 +42,11 @@
     "test": "jest --verbose --maxWorkers=50%",
     "test:watch": "jest --watch --verbose --maxWorkers=25%",
     "test:ci": "jest --ci --bail --runInBand",
+    "test:package": "node --test test/package.test.mjs",
     "prepare": "husky install",
     "deploy": "npm publish",
-    "build": "node --experimental-specifier-resolution=node --loader ts-node/esm build.ts && prettier -w lib"
+    "build": "node --experimental-specifier-resolution=node --loader ts-node/esm build.ts && prettier -w dist --ignore-path .prettierignore",
+    "prepack": "npm run build"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.17.12",
@@ -55,6 +57,7 @@
     "@types/node": "^20.0.0",
     "@typescript-eslint/eslint-plugin": "^5.3.0",
     "@typescript-eslint/parser": "^5.3.1",
+    "change-case": "^4.1.2",
     "commitizen": "^4.2.3",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^8.5.0",
