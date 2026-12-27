@@ -1,35 +1,18 @@
 import { camelCase, isBorderToken, isBorderRadiusToken, isShadowToken, isTypographyToken } from './helpers';
 
-import type { Transform, Token } from './types';
+import type { Token, Transform } from './types';
 
-const or =
-  (...fns: Transform['matcher'][]) =>
-  (t: Token) =>
-    fns.some((f) => f?.(t));
+// Removes the path segments that do not belong in the public token name.
+function nameSegments(token: Token): string[] {
+  if (isShadowToken(token)) return token.path.slice(2);
+  if (isBorderToken(token) || isBorderRadiusToken(token) || isTypographyToken(token)) return token.path.slice(1, -1);
+  return token.path.slice(1);
+}
 
-const isTypographyOrBorderOrRadiusToken = (token: Token): boolean =>
-  or(isBorderToken, isBorderRadiusToken, isTypographyToken)(token);
-
-const itemSubitemCamel: Transform = {
-  name: 'name/item-subitem/camel',
+const name: Transform = {
+  name: 'tokens/name',
   type: 'name',
-  matcher: isShadowToken,
-  transformer: function (token, options) {
-    const tokenPaths = [...token.path];
-    return camelCase([options?.prefix].concat(tokenPaths.slice(2, tokenPaths.length)).join(' '));
-  },
+  transform: (token, config) => camelCase([config.prefix, ...nameSegments(token)].join(' ')),
 };
 
-const typeItemCamel: Transform = {
-  name: 'name/type-item/camel',
-  type: 'name',
-  matcher: isTypographyOrBorderOrRadiusToken,
-  transformer: function (token, options) {
-    return camelCase([options?.prefix].concat(token.path.slice(1, token.path.length - 1)).join(' '));
-  },
-};
-
-export default {
-  itemSubitemCamel,
-  typeItemCamel,
-};
+export default [name];

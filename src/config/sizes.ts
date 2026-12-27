@@ -1,7 +1,7 @@
 export default [
   {
     destination: 'sizes/index.js',
-    format: 'javascript/module-flat-esm',
+    format: 'tokens/default-esm',
     filter: {
       attributes: {
         category: 'sizes',
@@ -10,7 +10,7 @@ export default [
   },
   {
     destination: 'sizes/index.d.ts',
-    format: 'typescript/module-flat-declarations',
+    format: 'tokens/default-declarations',
     filter: {
       attributes: {
         category: 'sizes',

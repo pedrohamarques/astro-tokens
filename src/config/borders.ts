@@ -1,7 +1,7 @@
 export default [
   {
     destination: 'borders/index.js',
-    format: 'javascript/module-flat-esm',
+    format: 'tokens/default-esm',
     filter: {
       attributes: {
         category: 'borders',
@@ -11,7 +11,7 @@ export default [
   },
   {
     destination: 'borders/index.d.ts',
-    format: 'typescript/module-flat-declarations',
+    format: 'tokens/default-declarations',
     filter: {
       attributes: {
         category: 'borders',

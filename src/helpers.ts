@@ -1,46 +1,35 @@
-import * as changeCase from 'change-case';
+import { camelCase as toCamelCase } from 'change-case';
 import type { Token, Options } from './types';
 
-type TokenTypes = keyof typeof TOKEN_TYPES;
-type StaticType = TokenTypes | string;
-
-const TOKEN_TYPES = {
+const TOKEN_TYPES: Record<string, string> = {
   color: 'string',
 };
 
 function camelCase(input: string) {
-  return changeCase.camelCase(input, {
-    transform: changeCase.camelCaseTransformMerge,
-  });
+  return toCamelCase(input, { mergeAmbiguousCharacters: true });
 }
 
-function isStaticType(value?: boolean) {
-  return typeof value !== 'undefined' && typeof value === 'boolean' && value === true;
-}
-
-function getStaticType(tokenType: string, options: Options): StaticType {
-  if (isStaticType(options.isStaticType)) {
-    return TOKEN_TYPES[tokenType as TokenTypes] || tokenType;
+function getStaticType(tokenType: string, options: Options): string {
+  if (options.isStaticType === true) {
+    return TOKEN_TYPES[tokenType] || tokenType;
   }
   return tokenType || 'string';
 }
 
 function isBorderToken(token: Token) {
-  return token!.attributes!.category === 'borders';
+  return token.attributes!.category === 'borders';
 }
 
 function isBorderRadiusToken(token: Token) {
-  return token!.attributes!.category === 'radii';
+  return token.attributes!.category === 'radii';
 }
 
 function isShadowToken(token: Token) {
-  return token!.attributes!.category === 'effect' && token!.attributes!.type === 'shadow';
+  return token.attributes!.category === 'effect' && token.attributes!.type === 'shadow';
 }
 
 function isTypographyToken(token: Token) {
-  const tokenType = token!.attributes!.type!;
-  const tokenSubitem = token!.attributes!.subitem;
-  return camelCase(tokenType) === tokenSubitem;
+  return camelCase(token.attributes!.type as string) === token.attributes!.subitem;
 }
 
 export { camelCase, getStaticType, isBorderToken, isBorderRadiusToken, isShadowToken, isTypographyToken };

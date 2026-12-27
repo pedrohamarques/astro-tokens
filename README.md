@@ -27,6 +27,7 @@ The package is configured to expose `index.js` and `index.d.ts`, and to include 
 ```bash
 npm ci
 npm run lint
+npm run typecheck
 npm run test:ci
 npm run build
 npm run test:package

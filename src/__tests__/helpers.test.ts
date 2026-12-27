@@ -1,3 +1,4 @@
+import { describe, expect, it } from 'vitest';
 import type { Token } from '../types';
 
 import {
@@ -51,7 +52,7 @@ describe('helpers', () => {
           category: 'borders',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isBorderToken(token)).toBe(true);
     });
 
@@ -61,7 +62,7 @@ describe('helpers', () => {
           category: 'another',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isBorderToken(token)).toBe(false);
     });
   });
@@ -73,7 +74,7 @@ describe('helpers', () => {
           category: 'radii',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isBorderRadiusToken(token)).toBe(true);
     });
 
@@ -83,7 +84,7 @@ describe('helpers', () => {
           category: 'another',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isBorderRadiusToken(token)).toBe(false);
     });
   });
@@ -96,7 +97,7 @@ describe('helpers', () => {
           type: 'shadow',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isShadowToken(token)).toBe(true);
     });
 
@@ -106,7 +107,7 @@ describe('helpers', () => {
           category: 'another',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isShadowToken(token)).toBe(false);
     });
 
@@ -117,7 +118,7 @@ describe('helpers', () => {
           type: 'another',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isShadowToken(token)).toBe(false);
     });
   });
@@ -130,7 +131,7 @@ describe('helpers', () => {
           subitem: 'tokenType',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isTypographyToken(token)).toBe(true);
     });
 
@@ -141,7 +142,7 @@ describe('helpers', () => {
           subitem: 'tokenSubType',
         },
         value: 0,
-      } as Token;
+      } as unknown as Token;
       expect(isTypographyToken(token)).toBe(false);
     });
   });

@@ -19,7 +19,7 @@ jobs:
         run: npm ci
 
       - name: Linting
-        run: npm run lint && npx tsc --noEmit
+        run: npm run lint && npm run typecheck
 
       - name: Testing
         run: npm run test:ci

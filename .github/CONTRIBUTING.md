@@ -23,7 +23,7 @@ Removing or renaming a token is a breaking change.
 
 ```bash
 npm run lint
-npx tsc --noEmit
+npm run typecheck
 npm run test:ci
 npm run test:package
 ```

@@ -1,7 +1,7 @@
 export default [
   {
     destination: 'colors/index.js',
-    format: 'javascript/es6',
+    format: 'tokens/named-esm',
     filter: {
       attributes: {
         category: 'color',
@@ -10,7 +10,7 @@ export default [
   },
   {
     destination: 'colors/index.d.ts',
-    format: 'typescript/es6-declarations',
+    format: 'tokens/named-declarations',
     filter: {
       attributes: {
         category: 'color',
