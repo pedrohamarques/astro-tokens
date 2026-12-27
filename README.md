@@ -22,6 +22,27 @@ npm install @pedrohalmeida/astro-tokens
 
 The package is configured to expose `index.js` and `index.d.ts`, and to include the `dist/` directory. `dist/` is generated and not committed; `npm pack` and `npm publish` build it first, and `npm run test:package` checks the packed result. Refer to the exported files for the available tokens and import paths.
 
+## Usage
+
+Use the semantic themes and text styles in apps. The raw `colors` scales are the palette the themes are built from.
+
+```js
+import { themes, textStyles, sizes, radius } from '@pedrohalmeida/astro-tokens';
+
+const theme = themes.light; // or themes.dark
+
+const card = {
+  backgroundColor: theme.background.elevated,
+  borderColor: theme.border.subtle,
+  borderRadius: radius[8],
+  padding: sizes[16],
+};
+
+const title = { ...textStyles.headingMedium, color: theme.text.primary };
+```
+
+Text styles use absolute numbers, as React Native expects. Web-specific outputs are not available yet.
+
 ## Development
 
 ```bash

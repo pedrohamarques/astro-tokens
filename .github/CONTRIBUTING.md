@@ -2,6 +2,16 @@
 
 This repository is the source of truth for the Astro tokens. Values are changed here, in `tokens/primitive/`.
 
+## Token layers
+
+| Folder | Contains |
+|---|---|
+| `tokens/primitive/` | Raw values: color scales, sizes, fonts |
+| `tokens/themes/` | Semantic colors for light and dark. Both files define the same tokens |
+| `tokens/semantic/` | Composite tokens, such as text styles |
+
+Semantic tokens reference primitives, for example `{color.blue.600}`. `npm test` checks text contrast (WCAG AA) in both themes.
+
 ## Setup
 
 Use the Node.js version in `.nvmrc`, then install the locked dependencies:
@@ -12,7 +22,7 @@ npm ci
 
 ## Changing tokens
 
-1. Edit the files in `tokens/primitive/`. Do not edit `dist/`; it is generated.
+1. Edit the files in `tokens/`. Do not edit `dist/`; it is generated.
 2. Run `npm run test:package`. It fails if any published value changed.
 3. If the change is intended, accept it with `UPDATE_SNAPSHOT=1 npm run test:package` (in PowerShell: `$env:UPDATE_SNAPSHOT=1; npm run test:package`, then `Remove-Item Env:UPDATE_SNAPSHOT`).
 4. Commit the updated `test/package.snapshot.json` with your change, so the new values are visible in review.

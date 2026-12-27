@@ -1,7 +1,6 @@
 {
   "shadow": {
-    "$type": "shadow",
-    "tight": {
+    "1": {
       "$value": {
         "color": "rgba(0, 0, 0, 0.35)",
         "offsetX": "0px",
@@ -13,7 +12,7 @@
         "astro.elevation": 3
       }
     },
-    "medium": {
+    "2": {
       "$value": {
         "color": "rgba(0, 0, 0, 0.35)",
         "offsetX": "0px",
@@ -25,7 +24,7 @@
         "astro.elevation": 6
       }
     },
-    "distant": {
+    "3": {
       "$value": {
         "color": "rgba(0, 0, 0, 0.35)",
         "offsetX": "0px",
@@ -37,7 +36,7 @@
         "astro.elevation": 12
       }
     },
-    "loose": {
+    "4": {
       "$value": {
         "color": "rgba(0, 0, 0, 0.35)",
         "offsetX": "0px",
@@ -48,6 +47,7 @@
       "$extensions": {
         "astro.elevation": 20
       }
-    }
+    },
+    "$type": "shadow"
   }
 }

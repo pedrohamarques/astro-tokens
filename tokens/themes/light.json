@@ -1,0 +1,122 @@
+{
+  "theme": {
+    "$type": "color",
+    "background": {
+      "default": {
+        "$value": "{color.white}"
+      },
+      "subtle": {
+        "$value": "{color.neutral.50}"
+      },
+      "elevated": {
+        "$value": "{color.white}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "{color.neutral.950}"
+      },
+      "secondary": {
+        "$value": "{color.neutral.700}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.400}"
+      },
+      "inverse": {
+        "$value": "{color.white}"
+      },
+      "link": {
+        "$value": "{color.blue.700}"
+      }
+    },
+    "border": {
+      "subtle": {
+        "$value": "{color.neutral.200}"
+      },
+      "strong": {
+        "$value": "{color.neutral.500}"
+      },
+      "focus": {
+        "$value": "{color.blue.600}"
+      }
+    },
+    "action": {
+      "background": {
+        "$value": "{color.blue.600}"
+      },
+      "backgroundPressed": {
+        "$value": "{color.blue.700}"
+      },
+      "backgroundSubtle": {
+        "$value": "{color.blue.50}"
+      },
+      "text": {
+        "$value": "{color.white}"
+      }
+    },
+    "feedback": {
+      "danger": {
+        "background": {
+          "$value": "{color.red.50}"
+        },
+        "text": {
+          "$value": "{color.red.800}"
+        },
+        "solid": {
+          "$value": "{color.red.600}"
+        },
+        "onSolid": {
+          "$value": "{color.white}"
+        }
+      },
+      "warning": {
+        "background": {
+          "$value": "{color.amber.50}"
+        },
+        "text": {
+          "$value": "{color.amber.800}"
+        },
+        "solid": {
+          "$value": "{color.amber.400}"
+        },
+        "onSolid": {
+          "$value": "{color.neutral.950}"
+        }
+      },
+      "success": {
+        "background": {
+          "$value": "{color.green.50}"
+        },
+        "text": {
+          "$value": "{color.green.800}"
+        },
+        "solid": {
+          "$value": "{color.green.700}"
+        },
+        "onSolid": {
+          "$value": "{color.white}"
+        }
+      },
+      "info": {
+        "background": {
+          "$value": "{color.blue.50}"
+        },
+        "text": {
+          "$value": "{color.blue.800}"
+        },
+        "solid": {
+          "$value": "{color.blue.600}"
+        },
+        "onSolid": {
+          "$value": "{color.white}"
+        }
+      }
+    },
+    "overlay": {
+      "$value": "rgba(0, 0, 0, 0.56)"
+    }
+  }
+}

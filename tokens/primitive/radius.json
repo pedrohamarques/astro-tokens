@@ -1,22 +1,22 @@
 {
-  "radii": {
-    "$type": "dimension",
-    "none": {
+  "radius": {
+    "0": {
       "$value": "0px"
     },
-    "mini": {
+    "4": {
       "$value": "4px"
     },
-    "small": {
+    "8": {
       "$value": "8px"
     },
-    "medium": {
+    "16": {
       "$value": "16px"
     },
-    "large": {
+    "24": {
       "$value": "24px"
     },
-    "circular": {
+    "$type": "dimension",
+    "full": {
       "$value": "512px"
     }
   }

@@ -6,3 +6,7 @@ import shadows from './dist/shadows/index.js';
 import sizes from './dist/sizes/index.js';
 
 export { borders, colors, radius, shadows, sizes, typography };
+import * as themes from './dist/themes/index.js';
+import textStyles from './dist/text-styles/index.js';
+
+export { textStyles, themes };

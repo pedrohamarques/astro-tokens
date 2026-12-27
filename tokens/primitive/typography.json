@@ -1,6 +1,6 @@
 {
-  "typography": {
-    "fontFamily": {
+  "font": {
+    "family": {
       "$type": "fontFamily",
       "base": {
         "$value": "Poppins"
@@ -9,59 +9,59 @@
         "$value": "Lato"
       }
     },
-    "fontWeight": {
-      "$type": "fontWeight",
-      "bold": {
-        "$value": 700
+    "weight": {
+      "300": {
+        "$value": 300
       },
-      "semibold": {
-        "$value": 600
-      },
-      "medium": {
-        "$value": 500
-      },
-      "regular": {
+      "400": {
         "$value": 400
       },
-      "light": {
-        "$value": 300
-      }
+      "500": {
+        "$value": 500
+      },
+      "600": {
+        "$value": 600
+      },
+      "700": {
+        "$value": 700
+      },
+      "$type": "fontWeight"
     },
-    "fontSize": {
-      "$type": "dimension",
-      "micro": {
+    "size": {
+      "12": {
         "$value": "12px"
       },
-      "mini": {
+      "14": {
         "$value": "14px"
       },
-      "smaller": {
+      "16": {
         "$value": "16px"
       },
-      "small": {
+      "18": {
         "$value": "18px"
       },
-      "medium": {
+      "20": {
         "$value": "20px"
       },
-      "large": {
+      "24": {
         "$value": "24px"
       },
-      "larger": {
+      "28": {
         "$value": "28px"
       },
-      "great": {
+      "32": {
         "$value": "32px"
       },
-      "macro": {
+      "40": {
         "$value": "40px"
       },
-      "mega": {
+      "48": {
         "$value": "48px"
       },
-      "giant": {
+      "64": {
         "$value": "64px"
-      }
+      },
+      "$type": "dimension"
     },
     "letterSpacing": {
       "$type": "number",
@@ -82,19 +82,19 @@
       }
     },
     "lineHeight": {
-      "$type": "number",
-      "tight": {
+      "100": {
         "$value": 1
       },
-      "medium": {
+      "125": {
         "$value": 1.25
       },
-      "distant": {
+      "150": {
         "$value": 1.5
       },
-      "loose": {
+      "175": {
         "$value": 1.75
-      }
+      },
+      "$type": "number"
     }
   }
 }

@@ -9,7 +9,12 @@ const isObject = (value: unknown): value is Node =>
 const isDimension = (value: unknown) => typeof value === 'string' && /^-?\d+(\.\d+)?(px|rem)$/.test(value);
 const isColor = (value: unknown) => typeof value === 'string' && /^(#[0-9a-f]{6}|rgba?\([\d\s.,]+\))$/i.test(value);
 
+const isReference = (value: unknown) => typeof value === 'string' && /^\{[\w.]+\}$/.test(value);
+
 const VALIDATORS: Record<string, (value: unknown) => boolean> = {
+  typography: (value) =>
+    isObject(value) &&
+    ['fontFamily', 'fontSize', 'fontWeight', 'lineHeight', 'letterSpacing'].every((name) => isReference(value[name])),
   color: isColor,
   dimension: isDimension,
   number: (value) => typeof value === 'number',
@@ -30,7 +35,7 @@ function findErrors(node: Node, path: string, inheritedType?: string): string[] 
     );
     if (unknown.length) return [`${path}: unexpected ${unknown.join(', ')}`];
     if (!type || !VALIDATORS[type]) return [`${path}: missing or unsupported $type`];
-    return VALIDATORS[type](node.$value) ? [] : [`${path}: invalid ${type} value`];
+    return isReference(node.$value) || VALIDATORS[type](node.$value) ? [] : [`${path}: invalid ${type} value`];
   }
 
   return Object.entries(node).flatMap(([key, child]) => {
