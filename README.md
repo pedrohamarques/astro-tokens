@@ -20,28 +20,68 @@ Once published on npm:
 npm install @pedrohalmeida/astro-tokens
 ```
 
-The package is configured to expose `index.js` and `index.d.ts`, and to include the `dist/` directory. `dist/` is generated and not committed; `npm pack` and `npm publish` build it first, and `npm run test:package` checks the packed result. Refer to the exported files for the available tokens and import paths.
+| Import | For | Contents |
+|---|---|---|
+| `@pedrohalmeida/astro-tokens/native` | React Native | Unitless numbers, shadow props, text styles, themes |
+| `@pedrohalmeida/astro-tokens/web` | Web JavaScript and CSS-in-JS | Values with units, text styles, themes |
+| `@pedrohalmeida/astro-tokens/css` | Web | CSS custom properties and text classes, light theme |
+| `@pedrohalmeida/astro-tokens/css/dark.css` | Web | Dark theme overrides |
+| `@pedrohalmeida/astro-tokens/tokens.json` | Tools | Resolved token values |
+
+The JavaScript entries are ES modules with types. With Jest, add the package to the packages Babel transforms (`transformIgnorePatterns`). Import paths rely on package `exports`, which Metro supports by default from React Native 0.79.
 
 ## Usage
 
 Use the semantic themes and text styles in apps. The raw `colors` scales are the palette the themes are built from.
 
-```js
-import { themes, textStyles, sizes, radius } from '@pedrohalmeida/astro-tokens';
+### React Native
 
-const theme = themes.light; // or themes.dark
+```js
+import { themes, textStyles, sizes, radius, shadows } from '@pedrohalmeida/astro-tokens/native';
+
+const theme = themes.light; // or themes.dark, for example from useColorScheme()
 
 const card = {
   backgroundColor: theme.background.elevated,
   borderColor: theme.border.subtle,
   borderRadius: radius[8],
   padding: sizes[16],
+  ...shadows[1],
 };
 
 const title = { ...textStyles.headingMedium, color: theme.text.primary };
 ```
 
-Text styles use absolute numbers, as React Native expects. Web-specific outputs are not available yet.
+`shadows` contains both the `shadow*` props with `elevation` and a `boxShadow` string. On React Native versions that support `boxShadow`, use one or the other, not both.
+
+### Web
+
+```js
+import '@pedrohalmeida/astro-tokens/css';
+import '@pedrohalmeida/astro-tokens/css/dark.css'; // after the line above
+```
+
+```css
+.card {
+  background: var(--astro-background-elevated);
+  border: var(--astro-border-width-1) solid var(--astro-border-subtle);
+  border-radius: var(--astro-radius-8);
+  padding: var(--astro-size-16);
+}
+```
+
+```html
+<h2 class="astro-text-heading-medium">Title</h2>
+```
+
+The dark theme follows the system setting. Set `data-theme="light"` or `data-theme="dark"` on the root element to override it.
+
+### Fonts
+
+The package does not ship font files. The text styles use [Poppins](https://fonts.google.com/specimen/Poppins).
+
+- **Web:** load Poppins in weights 400, 600 and 700.
+- **React Native:** add the font files to the app under these names: `Poppins-Regular`, `Poppins-SemiBold` and `Poppins-Bold`. Do not set `fontWeight` together with these families.
 
 ## Development
 

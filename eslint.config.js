@@ -5,7 +5,7 @@ import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
 export default defineConfig(
-  globalIgnores(['dist/', 'index.d.ts']),
+  globalIgnores(['dist/']),
   js.configs.recommended,
   tseslint.configs.recommended,
   prettier,

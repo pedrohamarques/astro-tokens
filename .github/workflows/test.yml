@@ -26,3 +26,6 @@ jobs:
 
       - name: Testing the packed package
         run: npm run test:package
+
+      - name: Checking package exports
+        run: npm run check:package

@@ -4,14 +4,20 @@
   "author": "Pedro Almeida",
   "homepage": "https://github.com/pedrohamarques/astro-tokens#readme",
   "description": "Astro Tokens Rebirth: independently maintained design tokens forked from Magnetis Astro",
-  "main": "index.js",
-  "types": "index.d.ts",
   "type": "module",
   "exports": {
-    ".": {
-      "types": "./index.d.ts",
-      "import": "./index.js"
-    }
+    "./native": {
+      "types": "./dist/native/index.d.ts",
+      "default": "./dist/native/index.js"
+    },
+    "./web": {
+      "types": "./dist/web/index.d.ts",
+      "default": "./dist/web/index.js"
+    },
+    "./css": "./dist/css/tokens.css",
+    "./css/dark.css": "./dist/css/dark.css",
+    "./tokens.json": "./dist/tokens.json",
+    "./package.json": "./package.json"
   },
   "publishConfig": {
     "access": "public"
@@ -32,9 +38,7 @@
     "astro-tokens-rebirth"
   ],
   "files": [
-    "dist",
-    "index.js",
-    "index.d.ts"
+    "dist"
   ],
   "scripts": {
     "lint": "eslint .",
@@ -47,9 +51,11 @@
     "deploy": "npm publish",
     "build": "tsx build.ts && prettier -w dist --ignore-path .prettierignore",
     "prepack": "npm run build",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "check:package": "publint && attw --pack . --profile esm-only --exclude-entrypoints css css/dark.css tokens.json package.json"
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.6",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "^10.0.1",
@@ -64,6 +70,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
+    "publint": "^0.3.25",
     "style-dictionary": "^5.8.1",
     "tsx": "^4.23.16",
     "typescript": "~6.0.3",
@@ -81,5 +88,8 @@
     "commitizen": {
       "path": "./node_modules/cz-conventional-changelog"
     }
-  }
+  },
+  "sideEffects": [
+    "*.css"
+  ]
 }
