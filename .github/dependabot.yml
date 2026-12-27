@@ -3,11 +3,9 @@ updates:
   - package-ecosystem: npm
     directory: '/'
     schedule:
-      interval: daily
-      time: '11:00'
-      timezone: America/Sao_Paulo
-    pull-request-branch-name:
-      separator: '-'
-    open-pull-requests-limit: 10
-    reviewers:
-      - 'magnetis/frontend'
+      interval: weekly
+    groups:
+      minor-and-patch:
+        update-types:
+          - minor
+          - patch

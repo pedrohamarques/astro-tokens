@@ -1,14 +1,16 @@
 # Astro Tokens Rebirth
 
-Independently maintained design tokens based on the original **Magnetis Astro** design system.
+A continuation of [Magnetis Astro Tokens](https://github.com/magnetis/astro-tokens): design tokens based on the original **Magnetis Astro** design system, for React Native and web projects.
 
-This repository is maintained by **Pedro Almeida** as a personal fork for continued development and reuse. It is not an official Magnetis project and is not affiliated with or endorsed by Magnetis.
+This repository is maintained by **Pedro Almeida**. It is not an official Magnetis project and is not affiliated with or endorsed by Magnetis.
+
+## Source of truth
+
+This repository is the source of truth for these tokens. There is no design file or other source to sync with: change values in `tokens/tokens.json`, as described in the [contributing guide](.github/CONTRIBUTING.md).
 
 ## Project origin and attribution
 
-Astro Tokens Rebirth is a fork of [Magnetis Astro Tokens](https://github.com/magnetis/astro-tokens), originally created for the Astro design system at Magnetis. The original project and its foundational work are credited to **Magnetis and its original contributors**. This fork preserves that history while being independently maintained.
-
-The original Astro Tokens package provided default tokens for Astro Native and projects based on the Astro design system, supporting consistent design and development. This fork may evolve independently; compatibility with the original package is not guaranteed.
+The original Astro Tokens package was created for the Astro design system at Magnetis and provided default tokens for Astro Native and projects based on that system. The original project and its foundational work are credited to **Magnetis and its original contributors**. This package is maintained independently and may evolve; compatibility with the original is not guaranteed.
 
 ## Installation
 
