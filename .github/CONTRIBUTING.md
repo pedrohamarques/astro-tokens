@@ -1,6 +1,6 @@
 # Contributing
 
-This repository is the source of truth for the Astro tokens. Values are changed here, in `tokens/tokens.json`.
+This repository is the source of truth for the Astro tokens. Values are changed here, in `tokens/primitive/`.
 
 ## Setup
 
@@ -12,10 +12,12 @@ npm ci
 
 ## Changing tokens
 
-1. Edit `tokens/tokens.json`. Do not edit `dist/`; it is generated.
+1. Edit the files in `tokens/primitive/`. Do not edit `dist/`; it is generated.
 2. Run `npm run test:package`. It fails if any published value changed.
 3. If the change is intended, accept it with `UPDATE_SNAPSHOT=1 npm run test:package` (in PowerShell: `$env:UPDATE_SNAPSHOT=1; npm run test:package`, then `Remove-Item Env:UPDATE_SNAPSHOT`).
 4. Commit the updated `test/package.snapshot.json` with your change, so the new values are visible in review.
+
+Tokens use the DTCG structure (`$value`, `$type`, `$description`) with string values such as `"4px"`. `npm test` validates it.
 
 Removing or renaming a token is a breaking change.
 

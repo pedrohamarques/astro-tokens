@@ -1,0 +1,53 @@
+{
+  "shadow": {
+    "$type": "shadow",
+    "tight": {
+      "$value": {
+        "color": "rgba(0, 0, 0, 0.35)",
+        "offsetX": "0px",
+        "offsetY": "1px",
+        "blur": "4px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "astro.elevation": 3
+      }
+    },
+    "medium": {
+      "$value": {
+        "color": "rgba(0, 0, 0, 0.35)",
+        "offsetX": "0px",
+        "offsetY": "3px",
+        "blur": "10px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "astro.elevation": 6
+      }
+    },
+    "distant": {
+      "$value": {
+        "color": "rgba(0, 0, 0, 0.35)",
+        "offsetX": "0px",
+        "offsetY": "6px",
+        "blur": "17px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "astro.elevation": 12
+      }
+    },
+    "loose": {
+      "$value": {
+        "color": "rgba(0, 0, 0, 0.35)",
+        "offsetX": "0px",
+        "offsetY": "10px",
+        "blur": "31px",
+        "spread": "0px"
+      },
+      "$extensions": {
+        "astro.elevation": 20
+      }
+    }
+  }
+}

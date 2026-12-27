@@ -1,0 +1,100 @@
+{
+  "typography": {
+    "fontFamily": {
+      "$type": "fontFamily",
+      "base": {
+        "$value": "Poppins"
+      },
+      "support": {
+        "$value": "Lato"
+      }
+    },
+    "fontWeight": {
+      "$type": "fontWeight",
+      "bold": {
+        "$value": 700
+      },
+      "semibold": {
+        "$value": 600
+      },
+      "medium": {
+        "$value": 500
+      },
+      "regular": {
+        "$value": 400
+      },
+      "light": {
+        "$value": 300
+      }
+    },
+    "fontSize": {
+      "$type": "dimension",
+      "micro": {
+        "$value": "12px"
+      },
+      "mini": {
+        "$value": "14px"
+      },
+      "smaller": {
+        "$value": "16px"
+      },
+      "small": {
+        "$value": "18px"
+      },
+      "medium": {
+        "$value": "20px"
+      },
+      "large": {
+        "$value": "24px"
+      },
+      "larger": {
+        "$value": "28px"
+      },
+      "great": {
+        "$value": "32px"
+      },
+      "macro": {
+        "$value": "40px"
+      },
+      "mega": {
+        "$value": "48px"
+      },
+      "giant": {
+        "$value": "64px"
+      }
+    },
+    "letterSpacing": {
+      "$type": "number",
+      "tight": {
+        "$value": -0.04
+      },
+      "auto": {
+        "$value": 0
+      },
+      "medium": {
+        "$value": 0.04
+      },
+      "distant": {
+        "$value": 0.08
+      },
+      "loose": {
+        "$value": 0.12
+      }
+    },
+    "lineHeight": {
+      "$type": "number",
+      "tight": {
+        "$value": 1
+      },
+      "medium": {
+        "$value": 1.25
+      },
+      "distant": {
+        "$value": 1.5
+      },
+      "loose": {
+        "$value": 1.75
+      }
+    }
+  }
+}

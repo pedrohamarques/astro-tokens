@@ -9,10 +9,10 @@ formats.forEach((format) => StyleDictionary.registerFormat(format));
 transforms.forEach((transform) => StyleDictionary.registerTransform(transform));
 
 const styleDictionary = new StyleDictionary({
-  source: ['tokens/*.json'],
+  source: ['tokens/**/*.json'],
   platforms: {
     astro: {
-      transforms: ['attribute/cti', 'tokens/name', 'color/css'],
+      transforms: transforms.map((transform) => transform.name),
       buildPath: 'dist/',
       files: Object.values(config).flat(),
     },

@@ -1,20 +1,14 @@
+import type { Token } from '../types';
+
 export default [
   {
     destination: 'typography/index.js',
-    format: 'font/css',
-    filter: {
-      attributes: {
-        category: 'typography',
-      },
-    },
+    format: 'tokens/named-esm',
+    filter: (token: Token) => token.path[0] === 'typography',
   },
   {
     destination: 'typography/index.d.ts',
-    format: 'font/ts-declarations',
-    filter: {
-      attributes: {
-        category: 'typography',
-      },
-    },
+    format: 'tokens/named-declarations',
+    filter: (token: Token) => token.path[0] === 'typography',
   },
 ];

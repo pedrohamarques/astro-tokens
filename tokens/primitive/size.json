@@ -1,0 +1,53 @@
+{
+  "sizes": {
+    "$type": "dimension",
+    "quark": {
+      "$value": "4px"
+    },
+    "nano": {
+      "$value": "8px"
+    },
+    "micro": {
+      "$value": "12px"
+    },
+    "mini": {
+      "$value": "16px"
+    },
+    "tiny": {
+      "$value": "20px"
+    },
+    "smaller": {
+      "$value": "24px"
+    },
+    "small": {
+      "$value": "32px"
+    },
+    "medium": {
+      "$value": "40px"
+    },
+    "large": {
+      "$value": "48px"
+    },
+    "larger": {
+      "$value": "56px"
+    },
+    "great": {
+      "$value": "64px"
+    },
+    "broad": {
+      "$value": "72px"
+    },
+    "huge": {
+      "$value": "88px"
+    },
+    "giant": {
+      "$value": "120px"
+    },
+    "vast": {
+      "$value": "160px"
+    },
+    "massive": {
+      "$value": "200px"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "radii": {
+    "$type": "dimension",
+    "none": {
+      "$value": "0px"
+    },
+    "mini": {
+      "$value": "4px"
+    },
+    "small": {
+      "$value": "8px"
+    },
+    "medium": {
+      "$value": "16px"
+    },
+    "large": {
+      "$value": "24px"
+    },
+    "circular": {
+      "$value": "512px"
+    }
+  }
+}

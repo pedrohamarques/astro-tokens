@@ -1,0 +1,368 @@
+{
+  "color": {
+    "$type": "color",
+    "solid": {
+      "faint": {
+        "black": {
+          "$value": "#000000"
+        },
+        "darkest": {
+          "$value": "#0e0f12"
+        },
+        "darker": {
+          "$value": "#1c1d21"
+        },
+        "dark": {
+          "$value": "#333840"
+        },
+        "medium": {
+          "$value": "#4c525e"
+        },
+        "light": {
+          "$value": "#6b7485"
+        }
+      },
+      "bright": {
+        "dark": {
+          "$value": "#9ea3ab"
+        },
+        "medium": {
+          "$value": "#c9ced6"
+        },
+        "light": {
+          "$value": "#e6eaf0"
+        },
+        "lighter": {
+          "$value": "#f5f6f7"
+        },
+        "lightest": {
+          "$value": "#f8f8f8"
+        },
+        "white": {
+          "$value": "#ffffff",
+          "$description": "background"
+        }
+      },
+      "primary": {
+        "darkest": {
+          "$value": "#002769"
+        },
+        "dark": {
+          "$value": "#1d52a8"
+        },
+        "medium": {
+          "$value": "#3172de"
+        },
+        "light": {
+          "$value": "#c2deff"
+        },
+        "lightest": {
+          "$value": "#eff5fc"
+        }
+      },
+      "alert": {
+        "darkest": {
+          "$value": "#480f11"
+        },
+        "dark": {
+          "$value": "#752427"
+        },
+        "medium": {
+          "$value": "#be4247"
+        },
+        "light": {
+          "$value": "#f57373"
+        },
+        "lightest": {
+          "$value": "#fdf3f3"
+        }
+      },
+      "warning": {
+        "darkest": {
+          "$value": "#634a02"
+        },
+        "dark": {
+          "$value": "#bc8b03"
+        },
+        "medium": {
+          "$value": "#fab905"
+        },
+        "light": {
+          "$value": "#fede87"
+        },
+        "lightest": {
+          "$value": "#fffae8"
+        }
+      },
+      "success": {
+        "darkest": {
+          "$value": "#305907"
+        },
+        "dark": {
+          "$value": "#69a42e"
+        },
+        "medium": {
+          "$value": "#91f033"
+        },
+        "light": {
+          "$value": "#cffca1"
+        },
+        "lightest": {
+          "$value": "#edfedd"
+        }
+      }
+    },
+    "transparent": {
+      "faint": {
+        "semiopaque": {
+          "$value": "rgba(14, 15, 18, 0.96)"
+        },
+        "diffuse": {
+          "$value": "rgba(14, 15, 18, 0.72)",
+          "$description": "•secondary text"
+        },
+        "stronger": {
+          "$value": "rgba(14, 15, 18, 0.56)"
+        },
+        "strong": {
+          "$value": "rgba(14, 15, 18, 0.48)",
+          "$description": "•tertiary text"
+        },
+        "medium": {
+          "$value": "rgba(14, 15, 18, 0.32)"
+        },
+        "soft": {
+          "$value": "rgba(14, 15, 18, 0.24)",
+          "$description": "•quaternary text level\n•border"
+        },
+        "softer": {
+          "$value": "rgba(14, 15, 18, 0.2)"
+        },
+        "clear": {
+          "$value": "rgba(14, 15, 18, 0.12)",
+          "$description": "•border\n•divider"
+        },
+        "semitransparent": {
+          "$value": "rgba(14, 15, 18, 0.08)"
+        }
+      },
+      "bright": {
+        "semiopaque": {
+          "$value": "rgba(255, 255, 255, 0.96)"
+        },
+        "diffuse": {
+          "$value": "rgba(255, 255, 255, 0.72)",
+          "$description": "•secondary text"
+        },
+        "stronger": {
+          "$value": "rgba(255, 255, 255, 0.56)"
+        },
+        "strong": {
+          "$value": "rgba(255, 255, 255, 0.48)",
+          "$description": "•tertiary text"
+        },
+        "medium": {
+          "$value": "rgba(255, 255, 255, 0.32)"
+        },
+        "soft": {
+          "$value": "rgba(255, 255, 255, 0.24)",
+          "$description": "•quaternary text\n•border"
+        },
+        "softer": {
+          "$value": "rgba(255, 255, 255, 0.2)"
+        },
+        "clear": {
+          "$value": "rgba(255, 255, 255, 0.12)",
+          "$description": "•border\n•divider"
+        },
+        "semitransparent": {
+          "$value": "rgba(255, 255, 255, 0.08)"
+        }
+      },
+      "primary": {
+        "semiopaque": {
+          "$value": "rgba(49, 114, 222, 0.96)"
+        },
+        "diffuse": {
+          "$value": "rgba(49, 114, 222, 0.72)"
+        },
+        "stronger": {
+          "$value": "rgba(49, 114, 222, 0.56)"
+        },
+        "strong": {
+          "$value": "rgba(49, 114, 222, 0.48)"
+        },
+        "medium": {
+          "$value": "rgba(49, 114, 222, 0.32)"
+        },
+        "soft": {
+          "$value": "rgba(49, 114, 222, 0.24)"
+        },
+        "softer": {
+          "$value": "rgba(49, 114, 222, 0.2)"
+        },
+        "clear": {
+          "$value": "rgba(49, 114, 222, 0.12)"
+        },
+        "semitransparent": {
+          "$value": "rgba(49, 114, 222, 0.08)"
+        }
+      },
+      "alert": {
+        "semiopaque": {
+          "$value": "rgba(190, 66, 71, 0.96)"
+        },
+        "diffuse": {
+          "$value": "rgba(190, 66, 71, 0.72)"
+        },
+        "stronger": {
+          "$value": "rgba(190, 66, 71, 0.56)"
+        },
+        "strong": {
+          "$value": "rgba(190, 66, 71, 0.48)"
+        },
+        "medium": {
+          "$value": "rgba(190, 66, 71, 0.32)"
+        },
+        "soft": {
+          "$value": "rgba(190, 66, 71, 0.24)"
+        },
+        "softer": {
+          "$value": "rgba(190, 66, 71, 0.2)"
+        },
+        "clear": {
+          "$value": "rgba(190, 66, 71, 0.12)"
+        },
+        "semitransparent": {
+          "$value": "rgba(190, 66, 71, 0.08)"
+        }
+      },
+      "warning": {
+        "semiopaque": {
+          "$value": "rgba(250, 185, 5, 0.96)"
+        },
+        "diffuse": {
+          "$value": "rgba(250, 185, 5, 0.72)"
+        },
+        "stronger": {
+          "$value": "rgba(250, 185, 5, 0.56)"
+        },
+        "strong": {
+          "$value": "rgba(250, 185, 5, 0.48)"
+        },
+        "medium": {
+          "$value": "rgba(250, 185, 5, 0.32)"
+        },
+        "soft": {
+          "$value": "rgba(250, 185, 5, 0.24)"
+        },
+        "softer": {
+          "$value": "rgba(250, 185, 5, 0.2)"
+        },
+        "clear": {
+          "$value": "rgba(250, 185, 5, 0.12)"
+        },
+        "semitransparent": {
+          "$value": "rgba(250, 185, 5, 0.08)"
+        }
+      },
+      "success": {
+        "semiopaque": {
+          "$value": "rgba(105, 164, 46, 0.96)"
+        },
+        "diffuse": {
+          "$value": "rgba(105, 164, 46, 0.72)"
+        },
+        "stronger": {
+          "$value": "rgba(105, 164, 46, 0.56)"
+        },
+        "strong": {
+          "$value": "rgba(105, 164, 46, 0.48)"
+        },
+        "medium": {
+          "$value": "rgba(105, 164, 46, 0.32)"
+        },
+        "soft": {
+          "$value": "rgba(105, 164, 46, 0.24)"
+        },
+        "softer": {
+          "$value": "rgba(105, 164, 46, 0.2)"
+        },
+        "clear": {
+          "$value": "rgba(105, 164, 46, 0.12)"
+        },
+        "semitransparent": {
+          "$value": "rgba(105, 164, 46, 0.08)"
+        }
+      }
+    },
+    "extended": {
+      "mercury": {
+        "darkest": {
+          "$value": "#3a3d8f"
+        },
+        "medium": {
+          "$value": "#6a6dc4"
+        },
+        "lightest": {
+          "$value": "#e7e8fe"
+        }
+      },
+      "saturn": {
+        "darkest": {
+          "$value": "#813a85"
+        },
+        "medium": {
+          "$value": "#e8afe9"
+        },
+        "lightest": {
+          "$value": "#ffe5ff"
+        }
+      },
+      "leo": {
+        "darkest": {
+          "$value": "#9e3310"
+        },
+        "medium": {
+          "$value": "#ff8933"
+        },
+        "lightest": {
+          "$value": "#ffd3bd"
+        }
+      },
+      "venus": {
+        "darkest": {
+          "$value": "#47277a"
+        },
+        "medium": {
+          "$value": "#7a4bc5"
+        },
+        "lightest": {
+          "$value": "#e6d6ff"
+        }
+      },
+      "aquarius": {
+        "darkest": {
+          "$value": "#1f7a59"
+        },
+        "medium": {
+          "$value": "#4ecc9e"
+        },
+        "lightest": {
+          "$value": "#a1eacf"
+        }
+      },
+      "neptune": {
+        "darkest": {
+          "$value": "#0a585c"
+        },
+        "medium": {
+          "$value": "#19dbe6"
+        },
+        "lightest": {
+          "$value": "#d1f8fa"
+        }
+      }
+    }
+  }
+}

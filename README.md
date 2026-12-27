@@ -6,7 +6,7 @@ This repository is maintained by **Pedro Almeida**. It is not an official Magnet
 
 ## Source of truth
 
-This repository is the source of truth for these tokens. There is no design file or other source to sync with: change values in `tokens/tokens.json`, as described in the [contributing guide](.github/CONTRIBUTING.md).
+This repository is the source of truth for these tokens. There is no design file or other source to sync with: change values in `tokens/primitive/`, as described in the [contributing guide](.github/CONTRIBUTING.md).
 
 ## Project origin and attribution
 

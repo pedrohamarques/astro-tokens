@@ -1,23 +1,14 @@
+import type { Token } from '../types';
+
 export default [
   {
     destination: 'colors/index.js',
     format: 'tokens/named-esm',
-    filter: {
-      attributes: {
-        category: 'color',
-      },
-    },
+    filter: (token: Token) => token.path[0] === 'color',
   },
   {
     destination: 'colors/index.d.ts',
     format: 'tokens/named-declarations',
-    filter: {
-      attributes: {
-        category: 'color',
-      },
-    },
-    options: {
-      isStaticType: true,
-    },
+    filter: (token: Token) => token.path[0] === 'color',
   },
 ];

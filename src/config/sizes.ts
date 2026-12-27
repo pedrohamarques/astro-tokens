@@ -1,23 +1,15 @@
+import type { Token } from '../types';
+
 export default [
   {
     destination: 'sizes/index.js',
     format: 'tokens/default-esm',
-    filter: {
-      attributes: {
-        category: 'sizes',
-      },
-    },
+    filter: (token: Token) => token.path[0] === 'sizes',
   },
   {
     destination: 'sizes/index.d.ts',
     format: 'tokens/default-declarations',
-    filter: {
-      attributes: {
-        category: 'sizes',
-      },
-    },
-    options: {
-      moduleName: 'sizes',
-    },
+    filter: (token: Token) => token.path[0] === 'sizes',
+    options: { moduleName: 'sizes' },
   },
 ];

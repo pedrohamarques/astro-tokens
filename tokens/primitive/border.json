@@ -1,0 +1,17 @@
+{
+  "borders": {
+    "$type": "dimension",
+    "hairline": {
+      "$value": "1px"
+    },
+    "thin": {
+      "$value": "2px"
+    },
+    "thick": {
+      "$value": "4px"
+    },
+    "heavy": {
+      "$value": "8px"
+    }
+  }
+}

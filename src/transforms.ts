@@ -1,18 +1,28 @@
-import { camelCase, isBorderToken, isBorderRadiusToken, isShadowToken, isTypographyToken } from './helpers';
+import { camelCase } from './helpers';
 
 import type { Token, Transform } from './types';
 
-// Removes the path segments that do not belong in the public token name.
-function nameSegments(token: Token): string[] {
-  if (isShadowToken(token)) return token.path.slice(2);
-  if (isBorderToken(token) || isBorderRadiusToken(token) || isTypographyToken(token)) return token.path.slice(1, -1);
-  return token.path.slice(1);
-}
-
+// The first path segment is the category, which is not part of the public token name.
 const name: Transform = {
   name: 'tokens/name',
   type: 'name',
-  transform: (token, config) => camelCase([config.prefix, ...nameSegments(token)].join(' ')),
+  transform: (token, config) => camelCase([config.prefix, ...token.path.slice(1)].join(' ')),
 };
 
-export default [name];
+// Dimensions are published as unitless numbers: "4px" becomes 4.
+const unitlessDimension: Transform = {
+  name: 'tokens/dimension/unitless',
+  type: 'value',
+  filter: (token) => token.$type === 'dimension',
+  transform: (token) => parseFloat(token.$value),
+};
+
+// The source stores ratios (1.25); the published value is a percentage (125).
+const percentage: Transform = {
+  name: 'tokens/typography/percentage',
+  type: 'value',
+  filter: (token: Token) => ['lineHeight', 'letterSpacing'].includes(token.path[1]),
+  transform: (token) => Math.round(token.$value * 10000) / 100,
+};
+
+export default [name, unitlessDimension, percentage];

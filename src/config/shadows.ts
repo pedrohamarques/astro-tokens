@@ -1,26 +1,15 @@
+import type { Token } from '../types';
+
 export default [
   {
     destination: 'shadows/index.js',
     format: 'shadow/styled',
-    filter: {
-      attributes: {
-        category: 'effect',
-        type: 'shadow',
-      },
-    },
+    filter: (token: Token) => token.path[0] === 'shadow',
   },
   {
     destination: 'shadows/index.d.ts',
     format: 'shadow/types',
-    filter: {
-      attributes: {
-        category: 'effect',
-        type: 'shadow',
-      },
-    },
-    options: {
-      isStaticType: true,
-      moduleName: 'shadows',
-    },
+    filter: (token: Token) => token.path[0] === 'shadow',
+    options: { moduleName: 'shadows' },
   },
 ];
