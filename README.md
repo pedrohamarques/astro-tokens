@@ -96,17 +96,13 @@ npm run test:package
 
 For interactive conventional commit messages, use `npx git-cz` if available in your local setup. Commitlint is configured as a development dependency.
 
-## Publishing
+## Preview
 
-Before a release, check the build, package contents, and security audit:
+`npm run preview` builds `site/index.html`, a page showing colors, typography, spacing, radius and shadows.
 
-```bash
-npm run build
-npm audit
-npm pack --dry-run
-```
+## Releases
 
-After verifying the package contents and your npm publishing permissions, publish the public scoped package with `npm publish --access public`.
+Versions and the changelog are managed with [Changesets](https://github.com/changesets/changesets). Run `npm run changeset` in any pull request that changes what gets published. See the [contributing guide](.github/CONTRIBUTING.md#releases).
 
 ## Issues and maintenance
 

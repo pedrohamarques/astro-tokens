@@ -58,4 +58,22 @@ Open pull requests against `main` and fill in the template. The checks above run
 
 ## Releases
 
-Versions follow [Semantic Versioning](https://semver.org/). Releases are manual for now: from an up-to-date `main`, run `npm version <major|minor|patch>`, `npm publish`, then `git push --follow-tags`. Publishing builds the package first.
+Versions follow [Semantic Versioning](https://semver.org/). Add a changeset to every pull request that changes what gets published:
+
+```bash
+npm run changeset
+```
+
+When changesets reach `main`, the release workflow opens a `chore: release` pull request that updates the version and `CHANGELOG.md`. Merging it publishes the package. Pull requests opened by the workflow do not trigger other workflows, so the release workflow runs the checks itself before publishing.
+
+### First release (maintainer, once)
+
+npm trusted publishing is configured on an existing package, so the first version is published by hand.
+
+1. On GitHub, under Settings > Actions > General, allow GitHub Actions to create pull requests.
+2. Merge to `main`, then merge the `chore: release` pull request the workflow opens.
+3. From an up-to-date `main`, run `npm ci`, `npm login` and `npm publish`.
+4. On npmjs.com, open the package settings and add a trusted publisher: GitHub Actions, repository `pedrohamarques/astro-tokens`, workflow `release.yml`.
+5. On GitHub, add the repository variable `NPM_PUBLISH_ENABLED` with the value `true`.
+
+To publish the preview page, set Settings > Pages > Source to GitHub Actions.

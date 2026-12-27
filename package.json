@@ -48,14 +48,18 @@
     "test:ci": "vitest run src --bail=1",
     "test:package": "node --test test/package.test.mjs",
     "prepare": "husky",
-    "deploy": "npm publish",
     "build": "tsx build.ts && prettier -w dist --ignore-path .prettierignore",
     "prepack": "npm run build",
     "typecheck": "tsc",
-    "check:package": "publint && attw --pack . --profile esm-only --exclude-entrypoints css css/dark.css tokens.json package.json"
+    "check:package": "publint && attw --pack . --profile esm-only --exclude-entrypoints css css/dark.css tokens.json package.json",
+    "changeset": "changeset",
+    "version:packages": "changeset version",
+    "release": "changeset publish",
+    "preview": "npm run build && node scripts/build-preview.mjs"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.6",
+    "@changesets/cli": "^3.2.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "^10.0.1",
