@@ -379,6 +379,30 @@
         "fontSize": 12,
         "lineHeight": 18,
         "letterSpacing": 0
+      },
+      "bodyLargeStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 18,
+        "lineHeight": 27,
+        "letterSpacing": 0
+      },
+      "bodyMediumStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0
+      },
+      "bodySmallStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 14,
+        "lineHeight": 21,
+        "letterSpacing": 0
+      },
+      "captionStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0
       }
     },
     "themes": {
@@ -823,6 +847,34 @@
         "fontFamily": "'Poppins', sans-serif",
         "fontSize": "0.75rem",
         "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "bodyLargeStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "1.125rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "bodyMediumStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "1rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "bodySmallStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "0.875rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "captionStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "0.75rem",
+        "fontWeight": 600,
         "lineHeight": 1.5,
         "letterSpacing": "0"
       }
@@ -1345,6 +1397,38 @@
     "  font-family: 'Poppins', sans-serif;",
     "  font-size: 0.75rem;",
     "  font-weight: 400;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-large-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 1.125rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-medium-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 1rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-small-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 0.875rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-caption-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 0.75rem;",
+    "  font-weight: 600;",
     "  line-height: 1.5;",
     "  letter-spacing: 0;",
     "}",
@@ -2465,6 +2549,46 @@
           "fontFamily": "Poppins",
           "fontSize": "12px",
           "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodyLargeStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodyMediumStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "16px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodySmallStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "14px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.captionStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "12px",
+          "fontWeight": 600,
           "lineHeight": 1.5,
           "letterSpacing": 0
         }
