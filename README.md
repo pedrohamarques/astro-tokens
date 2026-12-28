@@ -14,8 +14,6 @@ The original Astro Tokens package was created for the Astro design system at Mag
 
 ## Installation
 
-Once published on npm:
-
 ```bash
 npm install @pedrohalmeida/astro-tokens
 ```
