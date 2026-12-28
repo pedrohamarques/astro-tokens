@@ -70,6 +70,7 @@ function native(model: Model) {
       locations: stops.map((stop) => stop.position),
     })),
     durations: mapValues(model.durations, toNumber),
+    opacity: model.opacity,
     themes: model.themes,
   };
 }
@@ -105,6 +106,7 @@ function web(model: Model) {
         `linear-gradient(to top right, ${stops.map((stop) => `${stop.color} ${stop.position * 100}%`).join(', ')})`
     ),
     durations: model.durations,
+    opacity: model.opacity,
     themes: model.themes,
   };
 }

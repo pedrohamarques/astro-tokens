@@ -49,6 +49,7 @@ function createModel(tokens: Token[], themes: Record<string, Token[]>) {
     ),
     gradients: group(tokens, 'gradient') as unknown as Record<string, GradientStop[]>,
     durations: group(tokens, 'motion', 2) as Record<string, string>,
+    opacity: group(tokens, 'opacity') as unknown as Record<string, number>,
     font: {
       tokens: byPath(tokens, 'font'),
     },

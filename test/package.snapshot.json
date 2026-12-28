@@ -250,6 +250,9 @@
         ]
       }
     },
+    "opacity": {
+      "pressed": 0.7
+    },
     "radius": {
       "0": 0,
       "4": 4,
@@ -666,6 +669,9 @@
       "cartwheel": "linear-gradient(to top right, #2f70dc 0%, #73a7fe 100%)",
       "mayall": "linear-gradient(to top right, #f4807f 0%, #df6162 100%)"
     },
+    "opacity": {
+      "pressed": 0.7
+    },
     "radius": {
       "0": "0px",
       "4": "4px",
@@ -1071,6 +1077,7 @@
     "  --astro-duration-100: 100ms;",
     "  --astro-duration-200: 200ms;",
     "  --astro-duration-300: 300ms;",
+    "  --astro-opacity-pressed: 0.7;",
     "  --astro-font-family-base: 'Poppins', sans-serif;",
     "  --astro-font-family-support: 'Lato', sans-serif;",
     "  --astro-font-weight-300: 300;",
@@ -1952,6 +1959,10 @@
       "motion.duration.300": {
         "$type": "duration",
         "$value": "300ms"
+      },
+      "opacity.pressed": {
+        "$type": "number",
+        "$value": 0.7
       },
       "radius.0": {
         "$type": "dimension",
