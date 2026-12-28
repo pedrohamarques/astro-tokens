@@ -48,6 +48,7 @@ function createModel(tokens: Token[], themes: Record<string, Token[]>) {
       byPath(tokens, 'shadow').map((token) => [token.path[1], token.$extensions!['astro.elevation'] as number])
     ),
     gradients: group(tokens, 'gradient') as unknown as Record<string, GradientStop[]>,
+    durations: group(tokens, 'motion', 2) as Record<string, string>,
     font: {
       tokens: byPath(tokens, 'font'),
     },

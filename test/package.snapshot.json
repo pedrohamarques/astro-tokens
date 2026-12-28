@@ -131,6 +131,11 @@
       "white": "#ffffff",
       "black": "#000000"
     },
+    "durations": {
+      "100": 100,
+      "200": 200,
+      "300": 300
+    },
     "gradients": {
       "sombrero": {
         "colors": [
@@ -643,6 +648,11 @@
       "white": "#ffffff",
       "black": "#000000"
     },
+    "durations": {
+      "100": "100ms",
+      "200": "200ms",
+      "300": "300ms"
+    },
     "gradients": {
       "sombrero": "linear-gradient(to top right, #73a7fe 0%, #9bfb43 100%)",
       "hoag": "linear-gradient(to top right, #ffd688 0%, #fab907 100%)",
@@ -1058,6 +1068,9 @@
     "  --astro-gradient-centaurus: linear-gradient(to top right, #d18ad3 0%, #844087 100%);",
     "  --astro-gradient-cartwheel: linear-gradient(to top right, #2f70dc 0%, #73a7fe 100%);",
     "  --astro-gradient-mayall: linear-gradient(to top right, #f4807f 0%, #df6162 100%);",
+    "  --astro-duration-100: 100ms;",
+    "  --astro-duration-200: 200ms;",
+    "  --astro-duration-300: 300ms;",
     "  --astro-font-family-base: 'Poppins', sans-serif;",
     "  --astro-font-family-support: 'Lato', sans-serif;",
     "  --astro-font-weight-300: 300;",
@@ -1927,6 +1940,18 @@
             "position": 1
           }
         ]
+      },
+      "motion.duration.100": {
+        "$type": "duration",
+        "$value": "100ms"
+      },
+      "motion.duration.200": {
+        "$type": "duration",
+        "$value": "200ms"
+      },
+      "motion.duration.300": {
+        "$type": "duration",
+        "$value": "300ms"
       },
       "radius.0": {
         "$type": "dimension",

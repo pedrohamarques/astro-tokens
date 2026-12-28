@@ -19,7 +19,7 @@ const declarations = (entries: [string, string | number][], indent = '  ') =>
   entries.map(([name, value]) => `${indent}${PREFIX}-${name}: ${value};`).join('\n');
 
 function css(model: Model) {
-  const { colors, sizes, radius, borders, typography, shadows, textStyles, gradients, themes } = web(model);
+  const { colors, sizes, radius, borders, typography, shadows, textStyles, gradients, durations, themes } = web(model);
   const primitives = flatten({
     color: colors,
     size: sizes,
@@ -27,6 +27,7 @@ function css(model: Model) {
     border: { width: borders },
     shadow: shadows,
     gradient: gradients,
+    duration: durations,
   });
   // Names such as fontSize16 and lineHeight125 already carry their group.
   const fonts = flatten(typography).map(([name, value]): [string, string | number] => [
