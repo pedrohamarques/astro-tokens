@@ -13,6 +13,9 @@
       },
       "inverse": {
         "$value": "{color.neutral.900}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.100}"
       }
     },
     "text": {
@@ -41,6 +44,9 @@
       },
       "focus": {
         "$value": "{color.blue.600}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.200}"
       }
     },
     "action": {
@@ -55,6 +61,60 @@
       },
       "text": {
         "$value": "{color.white}"
+      },
+      "foreground": {
+        "$value": "{color.blue.700}"
+      },
+      "danger": {
+        "background": {
+          "$value": "{color.red.600}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.red.700}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.red.50}"
+        },
+        "text": {
+          "$value": "{color.white}"
+        },
+        "foreground": {
+          "$value": "{color.red.700}"
+        }
+      },
+      "success": {
+        "background": {
+          "$value": "{color.green.700}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.green.800}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.green.50}"
+        },
+        "text": {
+          "$value": "{color.white}"
+        },
+        "foreground": {
+          "$value": "{color.green.700}"
+        }
+      },
+      "neutral": {
+        "background": {
+          "$value": "{color.neutral.700}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.neutral.800}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.neutral.50}"
+        },
+        "text": {
+          "$value": "{color.white}"
+        },
+        "foreground": {
+          "$value": "{color.neutral.700}"
+        }
       }
     },
     "feedback": {
@@ -117,6 +177,17 @@
     },
     "overlay": {
       "$value": "rgba(0, 0, 0, 0.56)"
+    },
+    "control": {
+      "track": {
+        "$value": "{color.neutral.500}"
+      },
+      "trackActive": {
+        "$value": "{color.blue.600}"
+      },
+      "thumb": {
+        "$value": "{color.white}"
+      }
     }
   }
 }
