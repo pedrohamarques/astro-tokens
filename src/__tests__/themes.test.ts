@@ -55,6 +55,11 @@ const TEXT_PAIRS = [
     [`action.${name}.foreground`, `action.${name}.backgroundSubtle`],
     ...SURFACES.map((surface) => [`action.${name}.foreground`, surface]),
   ]),
+  // Inverse buttons only sit on the inverse background.
+  ['action.inverse.text', 'action.inverse.background'],
+  ['action.inverse.text', 'action.inverse.backgroundPressed'],
+  ['action.inverse.foreground', 'action.inverse.backgroundSubtle'],
+  ['action.inverse.foreground', 'background.inverse'],
   ['action.foreground', 'action.backgroundSubtle'],
   ...SURFACES.flatMap((surface) =>
     ['action.foreground', 'feedback.danger.text', 'feedback.success.text'].map((text) => [text, surface])

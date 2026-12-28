@@ -115,6 +115,23 @@
         "foreground": {
           "$value": "{color.neutral.700}"
         }
+      },
+      "inverse": {
+        "background": {
+          "$value": "{color.neutral.50}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.neutral.200}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.neutral.800}"
+        },
+        "text": {
+          "$value": "{color.neutral.950}"
+        },
+        "foreground": {
+          "$value": "{color.neutral.50}"
+        }
       }
     },
     "feedback": {

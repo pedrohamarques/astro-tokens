@@ -465,6 +465,13 @@
             "backgroundSubtle": "#f5f7f9",
             "text": "#ffffff",
             "foreground": "#575f6e"
+          },
+          "inverse": {
+            "background": "#f5f7f9",
+            "backgroundPressed": "#d8dce5",
+            "backgroundSubtle": "#444b57",
+            "text": "#1e2228",
+            "foreground": "#f5f7f9"
           }
         },
         "feedback": {
@@ -547,6 +554,13 @@
             "backgroundSubtle": "#444b57",
             "text": "#1e2228",
             "foreground": "#bfc6d3"
+          },
+          "inverse": {
+            "background": "#333842",
+            "backgroundPressed": "#575f6e",
+            "backgroundSubtle": "#d8dce5",
+            "text": "#f5f7f9",
+            "foreground": "#333842"
           }
         },
         "feedback": {
@@ -953,6 +967,13 @@
             "backgroundSubtle": "#f5f7f9",
             "text": "#ffffff",
             "foreground": "#575f6e"
+          },
+          "inverse": {
+            "background": "#f5f7f9",
+            "backgroundPressed": "#d8dce5",
+            "backgroundSubtle": "#444b57",
+            "text": "#1e2228",
+            "foreground": "#f5f7f9"
           }
         },
         "feedback": {
@@ -1035,6 +1056,13 @@
             "backgroundSubtle": "#444b57",
             "text": "#1e2228",
             "foreground": "#bfc6d3"
+          },
+          "inverse": {
+            "background": "#333842",
+            "backgroundPressed": "#575f6e",
+            "backgroundSubtle": "#d8dce5",
+            "text": "#f5f7f9",
+            "foreground": "#333842"
           }
         },
         "feedback": {
@@ -1333,6 +1361,11 @@
     "  --astro-action-neutral-background-subtle: #f5f7f9;",
     "  --astro-action-neutral-text: #ffffff;",
     "  --astro-action-neutral-foreground: #575f6e;",
+    "  --astro-action-inverse-background: #f5f7f9;",
+    "  --astro-action-inverse-background-pressed: #d8dce5;",
+    "  --astro-action-inverse-background-subtle: #444b57;",
+    "  --astro-action-inverse-text: #1e2228;",
+    "  --astro-action-inverse-foreground: #f5f7f9;",
     "  --astro-feedback-danger-background: #fef4f3;",
     "  --astro-feedback-danger-text: #80262a;",
     "  --astro-feedback-danger-solid: #c2454a;",
@@ -1514,6 +1547,11 @@
     "    --astro-action-neutral-background-subtle: #444b57;",
     "    --astro-action-neutral-text: #1e2228;",
     "    --astro-action-neutral-foreground: #bfc6d3;",
+    "    --astro-action-inverse-background: #333842;",
+    "    --astro-action-inverse-background-pressed: #575f6e;",
+    "    --astro-action-inverse-background-subtle: #d8dce5;",
+    "    --astro-action-inverse-text: #f5f7f9;",
+    "    --astro-action-inverse-foreground: #333842;",
     "    --astro-feedback-danger-background: #3f0e10;",
     "    --astro-feedback-danger-text: #fecfcd;",
     "    --astro-feedback-danger-solid: #f4807f;",
@@ -1573,6 +1611,11 @@
     "  --astro-action-neutral-background-subtle: #444b57;",
     "  --astro-action-neutral-text: #1e2228;",
     "  --astro-action-neutral-foreground: #bfc6d3;",
+    "  --astro-action-inverse-background: #333842;",
+    "  --astro-action-inverse-background-pressed: #575f6e;",
+    "  --astro-action-inverse-background-subtle: #d8dce5;",
+    "  --astro-action-inverse-text: #f5f7f9;",
+    "  --astro-action-inverse-foreground: #333842;",
     "  --astro-feedback-danger-background: #3f0e10;",
     "  --astro-feedback-danger-text: #fecfcd;",
     "  --astro-feedback-danger-solid: #f4807f;",
@@ -2794,6 +2837,26 @@
           "$type": "color",
           "$value": "#575f6e"
         },
+        "theme.action.inverse.background": {
+          "$type": "color",
+          "$value": "#f5f7f9"
+        },
+        "theme.action.inverse.backgroundPressed": {
+          "$type": "color",
+          "$value": "#d8dce5"
+        },
+        "theme.action.inverse.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#444b57"
+        },
+        "theme.action.inverse.text": {
+          "$type": "color",
+          "$value": "#1e2228"
+        },
+        "theme.action.inverse.foreground": {
+          "$type": "color",
+          "$value": "#f5f7f9"
+        },
         "theme.feedback.danger.background": {
           "$type": "color",
           "$value": "#fef4f3"
@@ -3011,6 +3074,26 @@
         "theme.action.neutral.foreground": {
           "$type": "color",
           "$value": "#bfc6d3"
+        },
+        "theme.action.inverse.background": {
+          "$type": "color",
+          "$value": "#333842"
+        },
+        "theme.action.inverse.backgroundPressed": {
+          "$type": "color",
+          "$value": "#575f6e"
+        },
+        "theme.action.inverse.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#d8dce5"
+        },
+        "theme.action.inverse.text": {
+          "$type": "color",
+          "$value": "#f5f7f9"
+        },
+        "theme.action.inverse.foreground": {
+          "$type": "color",
+          "$value": "#333842"
         },
         "theme.feedback.danger.background": {
           "$type": "color",
