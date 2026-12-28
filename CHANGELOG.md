@@ -1,5 +1,11 @@
 # @pedrohalmeida/astro-tokens
 
+## 0.3.0
+
+### Minor Changes
+
+- 4a3abcf: Add gradient, duration and opacity tokens, theme colors for disabled, intent, inverse and control states, strong body and caption text styles, and the `headingExtraLarge` and `bodyExtraLarge` text styles. No existing value changed.
+
 ## 0.2.1
 
 ### Patch Changes
