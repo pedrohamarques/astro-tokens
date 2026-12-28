@@ -403,6 +403,18 @@
         "fontSize": 12,
         "lineHeight": 18,
         "letterSpacing": 0
+      },
+      "headingExtraLarge": {
+        "fontFamily": "Poppins-Bold",
+        "fontSize": 40,
+        "lineHeight": 50,
+        "letterSpacing": 0
+      },
+      "bodyExtraLarge": {
+        "fontFamily": "Poppins-Regular",
+        "fontSize": 24,
+        "lineHeight": 36,
+        "letterSpacing": 0
       }
     },
     "themes": {
@@ -875,6 +887,20 @@
         "fontFamily": "'Poppins', sans-serif",
         "fontSize": "0.75rem",
         "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "headingExtraLarge": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "2.5rem",
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "letterSpacing": "0"
+      },
+      "bodyExtraLarge": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "1.5rem",
+        "fontWeight": 400,
         "lineHeight": 1.5,
         "letterSpacing": "0"
       }
@@ -1429,6 +1455,22 @@
     "  font-family: 'Poppins', sans-serif;",
     "  font-size: 0.75rem;",
     "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-heading-extra-large {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 2.5rem;",
+    "  font-weight: 700;",
+    "  line-height: 1.25;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-extra-large {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 1.5rem;",
+    "  font-weight: 400;",
     "  line-height: 1.5;",
     "  letter-spacing: 0;",
     "}",
@@ -2589,6 +2631,26 @@
           "fontFamily": "Poppins",
           "fontSize": "12px",
           "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.headingExtraLarge": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "40px",
+          "fontWeight": 700,
+          "lineHeight": 1.25,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodyExtraLarge": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "24px",
+          "fontWeight": 400,
           "lineHeight": 1.5,
           "letterSpacing": 0
         }

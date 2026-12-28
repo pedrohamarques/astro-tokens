@@ -117,6 +117,24 @@
         "lineHeight": "{font.lineHeight.150}",
         "letterSpacing": "{font.letterSpacing.auto}"
       }
+    },
+    "headingExtraLarge": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{font.size.40}",
+        "fontWeight": "{font.weight.700}",
+        "lineHeight": "{font.lineHeight.125}",
+        "letterSpacing": "{font.letterSpacing.auto}"
+      }
+    },
+    "bodyExtraLarge": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{font.size.24}",
+        "fontWeight": "{font.weight.400}",
+        "lineHeight": "{font.lineHeight.150}",
+        "letterSpacing": "{font.letterSpacing.auto}"
+      }
     }
   }
 }
