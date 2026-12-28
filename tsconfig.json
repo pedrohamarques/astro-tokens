@@ -1,19 +1,13 @@
 {
   "compilerOptions": {
-    "target": "es2019",
-    "module": "ESNext",
-    "lib": ["ES2019"],
-    "removeComments": false,
-    "stripInternal": true,
-    "skipLibCheck": true,
+    "target": "es2023",
+    "module": "esnext",
     "moduleResolution": "bundler",
-    "noEmit": true,
-    "strictNullChecks": true,
-    "rootDir": "./",
+    "lib": ["es2023"],
+    "types": ["node"],
     "strict": true,
-    "declaration": false,
-    "typeRoots": ["node_modules/@types"]
+    "skipLibCheck": true,
+    "noEmit": true
   },
-  "include": ["src"],
-  "exclude": ["node_modules", "src/**/*.js"]
+  "include": ["src", "build.ts"]
 }
