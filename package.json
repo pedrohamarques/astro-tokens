@@ -1,6 +1,6 @@
 {
   "name": "@pedrohalmeida/astro-tokens",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": "Pedro Almeida",
   "homepage": "https://github.com/pedrohamarques/astro-tokens#readme",
   "description": "Astro Tokens Rebirth: independently maintained design tokens forked from Magnetis Astro",
