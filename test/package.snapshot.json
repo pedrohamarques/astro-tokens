@@ -131,6 +131,120 @@
       "white": "#ffffff",
       "black": "#000000"
     },
+    "gradients": {
+      "sombrero": {
+        "colors": [
+          "#73a7fe",
+          "#9bfb43"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "hoag": {
+        "colors": [
+          "#ffd688",
+          "#fab907"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "pinwheel": {
+        "colors": [
+          "#868fa1",
+          "#bfc6d3"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "blackHole": {
+        "colors": [
+          "#444b57",
+          "#1e2228"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "milkyWay": {
+        "colors": [
+          "#498bfa",
+          "#d18ad3"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "whirlpool": {
+        "colors": [
+          "#9bfb43",
+          "#5ea503"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "nebulosa": {
+        "colors": [
+          "#d18ad3",
+          "#00bec8",
+          "#83e405"
+        ],
+        "locations": [
+          0,
+          0.5,
+          1
+        ]
+      },
+      "andromeda": {
+        "colors": [
+          "#f4807f",
+          "#d18ad3"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "centaurus": {
+        "colors": [
+          "#d18ad3",
+          "#844087"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "cartwheel": {
+        "colors": [
+          "#2f70dc",
+          "#73a7fe"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "mayall": {
+        "colors": [
+          "#f4807f",
+          "#df6162"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      }
+    },
     "radius": {
       "0": 0,
       "4": 4,
@@ -529,6 +643,19 @@
       "white": "#ffffff",
       "black": "#000000"
     },
+    "gradients": {
+      "sombrero": "linear-gradient(to top right, #73a7fe 0%, #9bfb43 100%)",
+      "hoag": "linear-gradient(to top right, #ffd688 0%, #fab907 100%)",
+      "pinwheel": "linear-gradient(to top right, #868fa1 0%, #bfc6d3 100%)",
+      "blackHole": "linear-gradient(to top right, #444b57 0%, #1e2228 100%)",
+      "milkyWay": "linear-gradient(to top right, #498bfa 0%, #d18ad3 100%)",
+      "whirlpool": "linear-gradient(to top right, #9bfb43 0%, #5ea503 100%)",
+      "nebulosa": "linear-gradient(to top right, #d18ad3 0%, #00bec8 50%, #83e405 100%)",
+      "andromeda": "linear-gradient(to top right, #f4807f 0%, #d18ad3 100%)",
+      "centaurus": "linear-gradient(to top right, #d18ad3 0%, #844087 100%)",
+      "cartwheel": "linear-gradient(to top right, #2f70dc 0%, #73a7fe 100%)",
+      "mayall": "linear-gradient(to top right, #f4807f 0%, #df6162 100%)"
+    },
     "radius": {
       "0": "0px",
       "4": "4px",
@@ -920,6 +1047,17 @@
     "  --astro-shadow-2: 0px 3px 10px 0px rgba(0, 0, 0, 0.35);",
     "  --astro-shadow-3: 0px 6px 17px 0px rgba(0, 0, 0, 0.35);",
     "  --astro-shadow-4: 0px 10px 31px 0px rgba(0, 0, 0, 0.35);",
+    "  --astro-gradient-sombrero: linear-gradient(to top right, #73a7fe 0%, #9bfb43 100%);",
+    "  --astro-gradient-hoag: linear-gradient(to top right, #ffd688 0%, #fab907 100%);",
+    "  --astro-gradient-pinwheel: linear-gradient(to top right, #868fa1 0%, #bfc6d3 100%);",
+    "  --astro-gradient-black-hole: linear-gradient(to top right, #444b57 0%, #1e2228 100%);",
+    "  --astro-gradient-milky-way: linear-gradient(to top right, #498bfa 0%, #d18ad3 100%);",
+    "  --astro-gradient-whirlpool: linear-gradient(to top right, #9bfb43 0%, #5ea503 100%);",
+    "  --astro-gradient-nebulosa: linear-gradient(to top right, #d18ad3 0%, #00bec8 50%, #83e405 100%);",
+    "  --astro-gradient-andromeda: linear-gradient(to top right, #f4807f 0%, #d18ad3 100%);",
+    "  --astro-gradient-centaurus: linear-gradient(to top right, #d18ad3 0%, #844087 100%);",
+    "  --astro-gradient-cartwheel: linear-gradient(to top right, #2f70dc 0%, #73a7fe 100%);",
+    "  --astro-gradient-mayall: linear-gradient(to top right, #f4807f 0%, #df6162 100%);",
     "  --astro-font-family-base: 'Poppins', sans-serif;",
     "  --astro-font-family-support: 'Lato', sans-serif;",
     "  --astro-font-weight-300: 300;",
@@ -1642,6 +1780,153 @@
       "color.black": {
         "$type": "color",
         "$value": "#000000"
+      },
+      "gradient.sombrero": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#73a7fe",
+            "position": 0
+          },
+          {
+            "color": "#9bfb43",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.hoag": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#ffd688",
+            "position": 0
+          },
+          {
+            "color": "#fab907",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.pinwheel": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#868fa1",
+            "position": 0
+          },
+          {
+            "color": "#bfc6d3",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.blackHole": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#444b57",
+            "position": 0
+          },
+          {
+            "color": "#1e2228",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.milkyWay": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#498bfa",
+            "position": 0
+          },
+          {
+            "color": "#d18ad3",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.whirlpool": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#9bfb43",
+            "position": 0
+          },
+          {
+            "color": "#5ea503",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.nebulosa": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#d18ad3",
+            "position": 0
+          },
+          {
+            "color": "#00bec8",
+            "position": 0.5
+          },
+          {
+            "color": "#83e405",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.andromeda": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#f4807f",
+            "position": 0
+          },
+          {
+            "color": "#d18ad3",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.centaurus": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#d18ad3",
+            "position": 0
+          },
+          {
+            "color": "#844087",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.cartwheel": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#2f70dc",
+            "position": 0
+          },
+          {
+            "color": "#73a7fe",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.mayall": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#f4807f",
+            "position": 0
+          },
+          {
+            "color": "#df6162",
+            "position": 1
+          }
+        ]
       },
       "radius.0": {
         "$type": "dimension",

@@ -1,0 +1,141 @@
+{
+  "gradient": {
+    "$type": "gradient",
+    "sombrero": {
+      "$value": [
+        {
+          "color": "{color.blue.400}",
+          "position": 0
+        },
+        {
+          "color": "{color.green.200}",
+          "position": 1
+        }
+      ]
+    },
+    "hoag": {
+      "$value": [
+        {
+          "color": "{color.amber.200}",
+          "position": 0
+        },
+        {
+          "color": "{color.amber.300}",
+          "position": 1
+        }
+      ]
+    },
+    "pinwheel": {
+      "$value": [
+        {
+          "color": "{color.neutral.500}",
+          "position": 0
+        },
+        {
+          "color": "{color.neutral.300}",
+          "position": 1
+        }
+      ]
+    },
+    "blackHole": {
+      "$value": [
+        {
+          "color": "{color.neutral.800}",
+          "position": 0
+        },
+        {
+          "color": "{color.neutral.950}",
+          "position": 1
+        }
+      ]
+    },
+    "milkyWay": {
+      "$value": [
+        {
+          "color": "{color.blue.500}",
+          "position": 0
+        },
+        {
+          "color": "{color.pink.400}",
+          "position": 1
+        }
+      ]
+    },
+    "whirlpool": {
+      "$value": [
+        {
+          "color": "{color.green.200}",
+          "position": 0
+        },
+        {
+          "color": "{color.green.500}",
+          "position": 1
+        }
+      ]
+    },
+    "nebulosa": {
+      "$value": [
+        {
+          "color": "{color.pink.400}",
+          "position": 0
+        },
+        {
+          "color": "{color.cyan.400}",
+          "position": 0.5
+        },
+        {
+          "color": "{color.green.300}",
+          "position": 1
+        }
+      ]
+    },
+    "andromeda": {
+      "$value": [
+        {
+          "color": "{color.red.400}",
+          "position": 0
+        },
+        {
+          "color": "{color.pink.400}",
+          "position": 1
+        }
+      ]
+    },
+    "centaurus": {
+      "$value": [
+        {
+          "color": "{color.pink.400}",
+          "position": 0
+        },
+        {
+          "color": "{color.pink.700}",
+          "position": 1
+        }
+      ]
+    },
+    "cartwheel": {
+      "$value": [
+        {
+          "color": "{color.blue.600}",
+          "position": 0
+        },
+        {
+          "color": "{color.blue.400}",
+          "position": 1
+        }
+      ]
+    },
+    "mayall": {
+      "$value": [
+        {
+          "color": "{color.red.400}",
+          "position": 0
+        },
+        {
+          "color": "{color.red.500}",
+          "position": 1
+        }
+      ]
+    }
+  }
+}

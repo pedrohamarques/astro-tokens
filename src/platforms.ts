@@ -65,6 +65,10 @@ function native(model: Model) {
         letterSpacing: round(fontSize * style.letterSpacing),
       };
     }),
+    gradients: mapValues(model.gradients, (stops) => ({
+      colors: stops.map((stop) => stop.color),
+      locations: stops.map((stop) => stop.position),
+    })),
     themes: model.themes,
   };
 }
@@ -93,6 +97,12 @@ function web(model: Model) {
       lineHeight: style.lineHeight,
       letterSpacing: em(style.letterSpacing),
     })),
+    // Bottom left to top right, as the icons draw it.
+    gradients: mapValues(
+      model.gradients,
+      (stops) =>
+        `linear-gradient(to top right, ${stops.map((stop) => `${stop.color} ${stop.position * 100}%`).join(', ')})`
+    ),
     themes: model.themes,
   };
 }
