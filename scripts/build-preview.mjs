@@ -30,6 +30,10 @@ const body = [
   section('Theme colors', grid(themeItems(tokens.themes.light))),
   section('Palette', Object.values(hues).map(grid).join('')),
   section(
+    'Gradients',
+    grid(Object.entries(tokens.gradients).map(([name, value]) => item(name, box(`background:${value}`))))
+  ),
+  section(
     'Text styles',
     Object.keys(tokens.textStyles)
       .map((name) => {
