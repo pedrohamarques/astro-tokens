@@ -13,6 +13,9 @@
       },
       "inverse": {
         "$value": "{color.neutral.50}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.800}"
       }
     },
     "text": {
@@ -41,6 +44,9 @@
       },
       "focus": {
         "$value": "{color.blue.400}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.800}"
       }
     },
     "action": {
@@ -55,6 +61,77 @@
       },
       "text": {
         "$value": "{color.neutral.950}"
+      },
+      "foreground": {
+        "$value": "{color.blue.300}"
+      },
+      "danger": {
+        "background": {
+          "$value": "{color.red.400}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.red.300}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.red.950}"
+        },
+        "text": {
+          "$value": "{color.neutral.950}"
+        },
+        "foreground": {
+          "$value": "{color.red.300}"
+        }
+      },
+      "success": {
+        "background": {
+          "$value": "{color.green.400}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.green.300}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.green.950}"
+        },
+        "text": {
+          "$value": "{color.neutral.950}"
+        },
+        "foreground": {
+          "$value": "{color.green.300}"
+        }
+      },
+      "neutral": {
+        "background": {
+          "$value": "{color.neutral.300}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.neutral.200}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.neutral.800}"
+        },
+        "text": {
+          "$value": "{color.neutral.950}"
+        },
+        "foreground": {
+          "$value": "{color.neutral.300}"
+        }
+      },
+      "inverse": {
+        "background": {
+          "$value": "{color.neutral.900}"
+        },
+        "backgroundPressed": {
+          "$value": "{color.neutral.700}"
+        },
+        "backgroundSubtle": {
+          "$value": "{color.neutral.200}"
+        },
+        "text": {
+          "$value": "{color.neutral.50}"
+        },
+        "foreground": {
+          "$value": "{color.neutral.900}"
+        }
       }
     },
     "feedback": {
@@ -117,6 +194,17 @@
     },
     "overlay": {
       "$value": "rgba(0, 0, 0, 0.72)"
+    },
+    "control": {
+      "track": {
+        "$value": "{color.neutral.500}"
+      },
+      "trackActive": {
+        "$value": "{color.blue.500}"
+      },
+      "thumb": {
+        "$value": "{color.white}"
+      }
     }
   }
 }

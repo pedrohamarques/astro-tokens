@@ -38,6 +38,7 @@ function contrast(a: string, b: string) {
 
 const SURFACES = ['background.default', 'background.subtle', 'background.elevated'];
 const FEEDBACK = ['danger', 'warning', 'success', 'info'];
+const INTENTS = ['danger', 'success', 'neutral'];
 
 // WCAG 2.x AA: 4.5 for text, 3 for interface elements. Disabled text is exempt.
 const TEXT_PAIRS = [
@@ -48,8 +49,29 @@ const TEXT_PAIRS = [
   ['action.text', 'action.backgroundPressed'],
   ...FEEDBACK.map((name) => [`feedback.${name}.text`, `feedback.${name}.background`]),
   ...FEEDBACK.map((name) => [`feedback.${name}.onSolid`, `feedback.${name}.solid`]),
+  ...INTENTS.flatMap((name) => [
+    [`action.${name}.text`, `action.${name}.background`],
+    [`action.${name}.text`, `action.${name}.backgroundPressed`],
+    [`action.${name}.foreground`, `action.${name}.backgroundSubtle`],
+    ...SURFACES.map((surface) => [`action.${name}.foreground`, surface]),
+  ]),
+  // Inverse buttons only sit on the inverse background.
+  ['action.inverse.text', 'action.inverse.background'],
+  ['action.inverse.text', 'action.inverse.backgroundPressed'],
+  ['action.inverse.foreground', 'action.inverse.backgroundSubtle'],
+  ['action.inverse.foreground', 'background.inverse'],
+  ['action.foreground', 'action.backgroundSubtle'],
+  ...SURFACES.flatMap((surface) =>
+    ['action.foreground', 'feedback.danger.text', 'feedback.success.text'].map((text) => [text, surface])
+  ),
 ];
-const ELEMENT_PAIRS = SURFACES.flatMap((surface) => ['border.strong', 'border.focus'].map((item) => [item, surface]));
+const ELEMENT_PAIRS = [
+  ...SURFACES.flatMap((surface) =>
+    ['border.strong', 'border.focus', 'control.track', 'control.trackActive'].map((item) => [item, surface])
+  ),
+  ['control.thumb', 'control.track'],
+  ['control.thumb', 'control.trackActive'],
+];
 
 const themes = Object.fromEntries(
   ['light', 'dark'].map((name) => [name, Object.fromEntries(resolve(read(`themes/${name}.json`).theme as Node))])

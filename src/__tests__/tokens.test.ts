@@ -18,6 +18,13 @@ const VALIDATORS: Record<string, (value: unknown) => boolean> = {
   color: isColor,
   dimension: isDimension,
   number: (value) => typeof value === 'number',
+  gradient: (value) =>
+    Array.isArray(value) &&
+    value.length >= 2 &&
+    value.every(
+      (stop) => isObject(stop) && (isColor(stop.color) || isReference(stop.color)) && typeof stop.position === 'number'
+    ),
+  duration: (value) => typeof value === 'string' && /^\d+ms$/.test(value),
   fontFamily: (value) => typeof value === 'string' && value.length > 0,
   fontWeight: (value) => Number.isInteger(value) && (value as number) >= 1 && (value as number) <= 1000,
   shadow: (value) =>

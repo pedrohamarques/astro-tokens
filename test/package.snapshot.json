@@ -131,6 +131,128 @@
       "white": "#ffffff",
       "black": "#000000"
     },
+    "durations": {
+      "100": 100,
+      "200": 200,
+      "300": 300
+    },
+    "gradients": {
+      "sombrero": {
+        "colors": [
+          "#73a7fe",
+          "#9bfb43"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "hoag": {
+        "colors": [
+          "#ffd688",
+          "#fab907"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "pinwheel": {
+        "colors": [
+          "#868fa1",
+          "#bfc6d3"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "blackHole": {
+        "colors": [
+          "#444b57",
+          "#1e2228"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "milkyWay": {
+        "colors": [
+          "#498bfa",
+          "#d18ad3"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "whirlpool": {
+        "colors": [
+          "#9bfb43",
+          "#5ea503"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "nebulosa": {
+        "colors": [
+          "#d18ad3",
+          "#00bec8",
+          "#83e405"
+        ],
+        "locations": [
+          0,
+          0.5,
+          1
+        ]
+      },
+      "andromeda": {
+        "colors": [
+          "#f4807f",
+          "#d18ad3"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "centaurus": {
+        "colors": [
+          "#d18ad3",
+          "#844087"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "cartwheel": {
+        "colors": [
+          "#2f70dc",
+          "#73a7fe"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      },
+      "mayall": {
+        "colors": [
+          "#f4807f",
+          "#df6162"
+        ],
+        "locations": [
+          0,
+          1
+        ]
+      }
+    },
+    "opacity": {
+      "pressed": 0.7
+    },
     "radius": {
       "0": 0,
       "4": 4,
@@ -257,6 +379,42 @@
         "fontSize": 12,
         "lineHeight": 18,
         "letterSpacing": 0
+      },
+      "bodyLargeStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 18,
+        "lineHeight": 27,
+        "letterSpacing": 0
+      },
+      "bodyMediumStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0
+      },
+      "bodySmallStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 14,
+        "lineHeight": 21,
+        "letterSpacing": 0
+      },
+      "captionStrong": {
+        "fontFamily": "Poppins-SemiBold",
+        "fontSize": 12,
+        "lineHeight": 18,
+        "letterSpacing": 0
+      },
+      "headingExtraLarge": {
+        "fontFamily": "Poppins-Bold",
+        "fontSize": 40,
+        "lineHeight": 50,
+        "letterSpacing": 0
+      },
+      "bodyExtraLarge": {
+        "fontFamily": "Poppins-Regular",
+        "fontSize": 24,
+        "lineHeight": 36,
+        "letterSpacing": 0
       }
     },
     "themes": {
@@ -265,7 +423,8 @@
           "default": "#ffffff",
           "subtle": "#f5f7f9",
           "elevated": "#ffffff",
-          "inverse": "#333842"
+          "inverse": "#333842",
+          "disabled": "#eaedf2"
         },
         "text": {
           "primary": "#1e2228",
@@ -277,13 +436,43 @@
         "border": {
           "subtle": "#d8dce5",
           "strong": "#868fa1",
-          "focus": "#2f70dc"
+          "focus": "#2f70dc",
+          "disabled": "#d8dce5"
         },
         "action": {
           "background": "#2f70dc",
           "backgroundPressed": "#1f59ba",
           "backgroundSubtle": "#f2f7ff",
-          "text": "#ffffff"
+          "text": "#ffffff",
+          "foreground": "#1f59ba",
+          "danger": {
+            "background": "#c2454a",
+            "backgroundPressed": "#a13238",
+            "backgroundSubtle": "#fef4f3",
+            "text": "#ffffff",
+            "foreground": "#a13238"
+          },
+          "success": {
+            "background": "#3d6e01",
+            "backgroundPressed": "#2e5700",
+            "backgroundSubtle": "#e9ffdc",
+            "text": "#ffffff",
+            "foreground": "#3d6e01"
+          },
+          "neutral": {
+            "background": "#575f6e",
+            "backgroundPressed": "#444b57",
+            "backgroundSubtle": "#f5f7f9",
+            "text": "#ffffff",
+            "foreground": "#575f6e"
+          },
+          "inverse": {
+            "background": "#f5f7f9",
+            "backgroundPressed": "#d8dce5",
+            "backgroundSubtle": "#444b57",
+            "text": "#1e2228",
+            "foreground": "#f5f7f9"
+          }
         },
         "feedback": {
           "danger": {
@@ -311,14 +500,20 @@
             "onSolid": "#ffffff"
           }
         },
-        "overlay": "rgba(0, 0, 0, 0.56)"
+        "overlay": "rgba(0, 0, 0, 0.56)",
+        "control": {
+          "track": "#868fa1",
+          "trackActive": "#2f70dc",
+          "thumb": "#ffffff"
+        }
       },
       "dark": {
         "background": {
           "default": "#1e2228",
           "subtle": "#333842",
           "elevated": "#333842",
-          "inverse": "#f5f7f9"
+          "inverse": "#f5f7f9",
+          "disabled": "#444b57"
         },
         "text": {
           "primary": "#f5f7f9",
@@ -330,13 +525,43 @@
         "border": {
           "subtle": "#444b57",
           "strong": "#868fa1",
-          "focus": "#73a7fe"
+          "focus": "#73a7fe",
+          "disabled": "#444b57"
         },
         "action": {
           "background": "#73a7fe",
           "backgroundPressed": "#a5c7fe",
           "backgroundSubtle": "#061f4a",
-          "text": "#1e2228"
+          "text": "#1e2228",
+          "foreground": "#a5c7fe",
+          "danger": {
+            "background": "#f4807f",
+            "backgroundPressed": "#ffadaa",
+            "backgroundSubtle": "#3f0e10",
+            "text": "#1e2228",
+            "foreground": "#ffadaa"
+          },
+          "success": {
+            "background": "#6ec101",
+            "backgroundPressed": "#83e405",
+            "backgroundSubtle": "#132801",
+            "text": "#1e2228",
+            "foreground": "#83e405"
+          },
+          "neutral": {
+            "background": "#bfc6d3",
+            "backgroundPressed": "#d8dce5",
+            "backgroundSubtle": "#444b57",
+            "text": "#1e2228",
+            "foreground": "#bfc6d3"
+          },
+          "inverse": {
+            "background": "#333842",
+            "backgroundPressed": "#575f6e",
+            "backgroundSubtle": "#d8dce5",
+            "text": "#f5f7f9",
+            "foreground": "#333842"
+          }
         },
         "feedback": {
           "danger": {
@@ -364,7 +589,12 @@
             "onSolid": "#1e2228"
           }
         },
-        "overlay": "rgba(0, 0, 0, 0.72)"
+        "overlay": "rgba(0, 0, 0, 0.72)",
+        "control": {
+          "track": "#868fa1",
+          "trackActive": "#498bfa",
+          "thumb": "#ffffff"
+        }
       }
     },
     "typography": {
@@ -529,6 +759,27 @@
       "white": "#ffffff",
       "black": "#000000"
     },
+    "durations": {
+      "100": "100ms",
+      "200": "200ms",
+      "300": "300ms"
+    },
+    "gradients": {
+      "sombrero": "linear-gradient(to top right, #73a7fe 0%, #9bfb43 100%)",
+      "hoag": "linear-gradient(to top right, #ffd688 0%, #fab907 100%)",
+      "pinwheel": "linear-gradient(to top right, #868fa1 0%, #bfc6d3 100%)",
+      "blackHole": "linear-gradient(to top right, #444b57 0%, #1e2228 100%)",
+      "milkyWay": "linear-gradient(to top right, #498bfa 0%, #d18ad3 100%)",
+      "whirlpool": "linear-gradient(to top right, #9bfb43 0%, #5ea503 100%)",
+      "nebulosa": "linear-gradient(to top right, #d18ad3 0%, #00bec8 50%, #83e405 100%)",
+      "andromeda": "linear-gradient(to top right, #f4807f 0%, #d18ad3 100%)",
+      "centaurus": "linear-gradient(to top right, #d18ad3 0%, #844087 100%)",
+      "cartwheel": "linear-gradient(to top right, #2f70dc 0%, #73a7fe 100%)",
+      "mayall": "linear-gradient(to top right, #f4807f 0%, #df6162 100%)"
+    },
+    "opacity": {
+      "pressed": 0.7
+    },
     "radius": {
       "0": "0px",
       "4": "4px",
@@ -624,6 +875,48 @@
         "fontWeight": 400,
         "lineHeight": 1.5,
         "letterSpacing": "0"
+      },
+      "bodyLargeStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "1.125rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "bodyMediumStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "1rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "bodySmallStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "0.875rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "captionStrong": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "0.75rem",
+        "fontWeight": 600,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
+      },
+      "headingExtraLarge": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "2.5rem",
+        "fontWeight": 700,
+        "lineHeight": 1.25,
+        "letterSpacing": "0"
+      },
+      "bodyExtraLarge": {
+        "fontFamily": "'Poppins', sans-serif",
+        "fontSize": "1.5rem",
+        "fontWeight": 400,
+        "lineHeight": 1.5,
+        "letterSpacing": "0"
       }
     },
     "themes": {
@@ -632,7 +925,8 @@
           "default": "#ffffff",
           "subtle": "#f5f7f9",
           "elevated": "#ffffff",
-          "inverse": "#333842"
+          "inverse": "#333842",
+          "disabled": "#eaedf2"
         },
         "text": {
           "primary": "#1e2228",
@@ -644,13 +938,43 @@
         "border": {
           "subtle": "#d8dce5",
           "strong": "#868fa1",
-          "focus": "#2f70dc"
+          "focus": "#2f70dc",
+          "disabled": "#d8dce5"
         },
         "action": {
           "background": "#2f70dc",
           "backgroundPressed": "#1f59ba",
           "backgroundSubtle": "#f2f7ff",
-          "text": "#ffffff"
+          "text": "#ffffff",
+          "foreground": "#1f59ba",
+          "danger": {
+            "background": "#c2454a",
+            "backgroundPressed": "#a13238",
+            "backgroundSubtle": "#fef4f3",
+            "text": "#ffffff",
+            "foreground": "#a13238"
+          },
+          "success": {
+            "background": "#3d6e01",
+            "backgroundPressed": "#2e5700",
+            "backgroundSubtle": "#e9ffdc",
+            "text": "#ffffff",
+            "foreground": "#3d6e01"
+          },
+          "neutral": {
+            "background": "#575f6e",
+            "backgroundPressed": "#444b57",
+            "backgroundSubtle": "#f5f7f9",
+            "text": "#ffffff",
+            "foreground": "#575f6e"
+          },
+          "inverse": {
+            "background": "#f5f7f9",
+            "backgroundPressed": "#d8dce5",
+            "backgroundSubtle": "#444b57",
+            "text": "#1e2228",
+            "foreground": "#f5f7f9"
+          }
         },
         "feedback": {
           "danger": {
@@ -678,14 +1002,20 @@
             "onSolid": "#ffffff"
           }
         },
-        "overlay": "rgba(0, 0, 0, 0.56)"
+        "overlay": "rgba(0, 0, 0, 0.56)",
+        "control": {
+          "track": "#868fa1",
+          "trackActive": "#2f70dc",
+          "thumb": "#ffffff"
+        }
       },
       "dark": {
         "background": {
           "default": "#1e2228",
           "subtle": "#333842",
           "elevated": "#333842",
-          "inverse": "#f5f7f9"
+          "inverse": "#f5f7f9",
+          "disabled": "#444b57"
         },
         "text": {
           "primary": "#f5f7f9",
@@ -697,13 +1027,43 @@
         "border": {
           "subtle": "#444b57",
           "strong": "#868fa1",
-          "focus": "#73a7fe"
+          "focus": "#73a7fe",
+          "disabled": "#444b57"
         },
         "action": {
           "background": "#73a7fe",
           "backgroundPressed": "#a5c7fe",
           "backgroundSubtle": "#061f4a",
-          "text": "#1e2228"
+          "text": "#1e2228",
+          "foreground": "#a5c7fe",
+          "danger": {
+            "background": "#f4807f",
+            "backgroundPressed": "#ffadaa",
+            "backgroundSubtle": "#3f0e10",
+            "text": "#1e2228",
+            "foreground": "#ffadaa"
+          },
+          "success": {
+            "background": "#6ec101",
+            "backgroundPressed": "#83e405",
+            "backgroundSubtle": "#132801",
+            "text": "#1e2228",
+            "foreground": "#83e405"
+          },
+          "neutral": {
+            "background": "#bfc6d3",
+            "backgroundPressed": "#d8dce5",
+            "backgroundSubtle": "#444b57",
+            "text": "#1e2228",
+            "foreground": "#bfc6d3"
+          },
+          "inverse": {
+            "background": "#333842",
+            "backgroundPressed": "#575f6e",
+            "backgroundSubtle": "#d8dce5",
+            "text": "#f5f7f9",
+            "foreground": "#333842"
+          }
         },
         "feedback": {
           "danger": {
@@ -731,7 +1091,12 @@
             "onSolid": "#1e2228"
           }
         },
-        "overlay": "rgba(0, 0, 0, 0.72)"
+        "overlay": "rgba(0, 0, 0, 0.72)",
+        "control": {
+          "track": "#868fa1",
+          "trackActive": "#498bfa",
+          "thumb": "#ffffff"
+        }
       }
     },
     "typography": {
@@ -920,6 +1285,21 @@
     "  --astro-shadow-2: 0px 3px 10px 0px rgba(0, 0, 0, 0.35);",
     "  --astro-shadow-3: 0px 6px 17px 0px rgba(0, 0, 0, 0.35);",
     "  --astro-shadow-4: 0px 10px 31px 0px rgba(0, 0, 0, 0.35);",
+    "  --astro-gradient-sombrero: linear-gradient(to top right, #73a7fe 0%, #9bfb43 100%);",
+    "  --astro-gradient-hoag: linear-gradient(to top right, #ffd688 0%, #fab907 100%);",
+    "  --astro-gradient-pinwheel: linear-gradient(to top right, #868fa1 0%, #bfc6d3 100%);",
+    "  --astro-gradient-black-hole: linear-gradient(to top right, #444b57 0%, #1e2228 100%);",
+    "  --astro-gradient-milky-way: linear-gradient(to top right, #498bfa 0%, #d18ad3 100%);",
+    "  --astro-gradient-whirlpool: linear-gradient(to top right, #9bfb43 0%, #5ea503 100%);",
+    "  --astro-gradient-nebulosa: linear-gradient(to top right, #d18ad3 0%, #00bec8 50%, #83e405 100%);",
+    "  --astro-gradient-andromeda: linear-gradient(to top right, #f4807f 0%, #d18ad3 100%);",
+    "  --astro-gradient-centaurus: linear-gradient(to top right, #d18ad3 0%, #844087 100%);",
+    "  --astro-gradient-cartwheel: linear-gradient(to top right, #2f70dc 0%, #73a7fe 100%);",
+    "  --astro-gradient-mayall: linear-gradient(to top right, #f4807f 0%, #df6162 100%);",
+    "  --astro-duration-100: 100ms;",
+    "  --astro-duration-200: 200ms;",
+    "  --astro-duration-300: 300ms;",
+    "  --astro-opacity-pressed: 0.7;",
     "  --astro-font-family-base: 'Poppins', sans-serif;",
     "  --astro-font-family-support: 'Lato', sans-serif;",
     "  --astro-font-weight-300: 300;",
@@ -951,6 +1331,7 @@
     "  --astro-background-subtle: #f5f7f9;",
     "  --astro-background-elevated: #ffffff;",
     "  --astro-background-inverse: #333842;",
+    "  --astro-background-disabled: #eaedf2;",
     "  --astro-text-primary: #1e2228;",
     "  --astro-text-secondary: #575f6e;",
     "  --astro-text-disabled: #9fa8b8;",
@@ -959,10 +1340,32 @@
     "  --astro-border-subtle: #d8dce5;",
     "  --astro-border-strong: #868fa1;",
     "  --astro-border-focus: #2f70dc;",
+    "  --astro-border-disabled: #d8dce5;",
     "  --astro-action-background: #2f70dc;",
     "  --astro-action-background-pressed: #1f59ba;",
     "  --astro-action-background-subtle: #f2f7ff;",
     "  --astro-action-text: #ffffff;",
+    "  --astro-action-foreground: #1f59ba;",
+    "  --astro-action-danger-background: #c2454a;",
+    "  --astro-action-danger-background-pressed: #a13238;",
+    "  --astro-action-danger-background-subtle: #fef4f3;",
+    "  --astro-action-danger-text: #ffffff;",
+    "  --astro-action-danger-foreground: #a13238;",
+    "  --astro-action-success-background: #3d6e01;",
+    "  --astro-action-success-background-pressed: #2e5700;",
+    "  --astro-action-success-background-subtle: #e9ffdc;",
+    "  --astro-action-success-text: #ffffff;",
+    "  --astro-action-success-foreground: #3d6e01;",
+    "  --astro-action-neutral-background: #575f6e;",
+    "  --astro-action-neutral-background-pressed: #444b57;",
+    "  --astro-action-neutral-background-subtle: #f5f7f9;",
+    "  --astro-action-neutral-text: #ffffff;",
+    "  --astro-action-neutral-foreground: #575f6e;",
+    "  --astro-action-inverse-background: #f5f7f9;",
+    "  --astro-action-inverse-background-pressed: #d8dce5;",
+    "  --astro-action-inverse-background-subtle: #444b57;",
+    "  --astro-action-inverse-text: #1e2228;",
+    "  --astro-action-inverse-foreground: #f5f7f9;",
     "  --astro-feedback-danger-background: #fef4f3;",
     "  --astro-feedback-danger-text: #80262a;",
     "  --astro-feedback-danger-solid: #c2454a;",
@@ -980,6 +1383,9 @@
     "  --astro-feedback-info-solid: #2f70dc;",
     "  --astro-feedback-info-on-solid: #ffffff;",
     "  --astro-overlay: rgba(0, 0, 0, 0.56);",
+    "  --astro-control-track: #868fa1;",
+    "  --astro-control-track-active: #2f70dc;",
+    "  --astro-control-thumb: #ffffff;",
     "}",
     "",
     ".astro-text-display {",
@@ -1053,6 +1459,54 @@
     "  line-height: 1.5;",
     "  letter-spacing: 0;",
     "}",
+    "",
+    ".astro-text-body-large-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 1.125rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-medium-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 1rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-small-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 0.875rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-caption-strong {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 0.75rem;",
+    "  font-weight: 600;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-heading-extra-large {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 2.5rem;",
+    "  font-weight: 700;",
+    "  line-height: 1.25;",
+    "  letter-spacing: 0;",
+    "}",
+    "",
+    ".astro-text-body-extra-large {",
+    "  font-family: 'Poppins', sans-serif;",
+    "  font-size: 1.5rem;",
+    "  font-weight: 400;",
+    "  line-height: 1.5;",
+    "  letter-spacing: 0;",
+    "}",
     ""
   ],
   "darkCss": [
@@ -1063,6 +1517,7 @@
     "    --astro-background-subtle: #333842;",
     "    --astro-background-elevated: #333842;",
     "    --astro-background-inverse: #f5f7f9;",
+    "    --astro-background-disabled: #444b57;",
     "    --astro-text-primary: #f5f7f9;",
     "    --astro-text-secondary: #bfc6d3;",
     "    --astro-text-disabled: #6d7687;",
@@ -1071,10 +1526,32 @@
     "    --astro-border-subtle: #444b57;",
     "    --astro-border-strong: #868fa1;",
     "    --astro-border-focus: #73a7fe;",
+    "    --astro-border-disabled: #444b57;",
     "    --astro-action-background: #73a7fe;",
     "    --astro-action-background-pressed: #a5c7fe;",
     "    --astro-action-background-subtle: #061f4a;",
     "    --astro-action-text: #1e2228;",
+    "    --astro-action-foreground: #a5c7fe;",
+    "    --astro-action-danger-background: #f4807f;",
+    "    --astro-action-danger-background-pressed: #ffadaa;",
+    "    --astro-action-danger-background-subtle: #3f0e10;",
+    "    --astro-action-danger-text: #1e2228;",
+    "    --astro-action-danger-foreground: #ffadaa;",
+    "    --astro-action-success-background: #6ec101;",
+    "    --astro-action-success-background-pressed: #83e405;",
+    "    --astro-action-success-background-subtle: #132801;",
+    "    --astro-action-success-text: #1e2228;",
+    "    --astro-action-success-foreground: #83e405;",
+    "    --astro-action-neutral-background: #bfc6d3;",
+    "    --astro-action-neutral-background-pressed: #d8dce5;",
+    "    --astro-action-neutral-background-subtle: #444b57;",
+    "    --astro-action-neutral-text: #1e2228;",
+    "    --astro-action-neutral-foreground: #bfc6d3;",
+    "    --astro-action-inverse-background: #333842;",
+    "    --astro-action-inverse-background-pressed: #575f6e;",
+    "    --astro-action-inverse-background-subtle: #d8dce5;",
+    "    --astro-action-inverse-text: #f5f7f9;",
+    "    --astro-action-inverse-foreground: #333842;",
     "    --astro-feedback-danger-background: #3f0e10;",
     "    --astro-feedback-danger-text: #fecfcd;",
     "    --astro-feedback-danger-solid: #f4807f;",
@@ -1092,6 +1569,9 @@
     "    --astro-feedback-info-solid: #73a7fe;",
     "    --astro-feedback-info-on-solid: #1e2228;",
     "    --astro-overlay: rgba(0, 0, 0, 0.72);",
+    "    --astro-control-track: #868fa1;",
+    "    --astro-control-track-active: #498bfa;",
+    "    --astro-control-thumb: #ffffff;",
     "  }",
     "}",
     "",
@@ -1101,6 +1581,7 @@
     "  --astro-background-subtle: #333842;",
     "  --astro-background-elevated: #333842;",
     "  --astro-background-inverse: #f5f7f9;",
+    "  --astro-background-disabled: #444b57;",
     "  --astro-text-primary: #f5f7f9;",
     "  --astro-text-secondary: #bfc6d3;",
     "  --astro-text-disabled: #6d7687;",
@@ -1109,10 +1590,32 @@
     "  --astro-border-subtle: #444b57;",
     "  --astro-border-strong: #868fa1;",
     "  --astro-border-focus: #73a7fe;",
+    "  --astro-border-disabled: #444b57;",
     "  --astro-action-background: #73a7fe;",
     "  --astro-action-background-pressed: #a5c7fe;",
     "  --astro-action-background-subtle: #061f4a;",
     "  --astro-action-text: #1e2228;",
+    "  --astro-action-foreground: #a5c7fe;",
+    "  --astro-action-danger-background: #f4807f;",
+    "  --astro-action-danger-background-pressed: #ffadaa;",
+    "  --astro-action-danger-background-subtle: #3f0e10;",
+    "  --astro-action-danger-text: #1e2228;",
+    "  --astro-action-danger-foreground: #ffadaa;",
+    "  --astro-action-success-background: #6ec101;",
+    "  --astro-action-success-background-pressed: #83e405;",
+    "  --astro-action-success-background-subtle: #132801;",
+    "  --astro-action-success-text: #1e2228;",
+    "  --astro-action-success-foreground: #83e405;",
+    "  --astro-action-neutral-background: #bfc6d3;",
+    "  --astro-action-neutral-background-pressed: #d8dce5;",
+    "  --astro-action-neutral-background-subtle: #444b57;",
+    "  --astro-action-neutral-text: #1e2228;",
+    "  --astro-action-neutral-foreground: #bfc6d3;",
+    "  --astro-action-inverse-background: #333842;",
+    "  --astro-action-inverse-background-pressed: #575f6e;",
+    "  --astro-action-inverse-background-subtle: #d8dce5;",
+    "  --astro-action-inverse-text: #f5f7f9;",
+    "  --astro-action-inverse-foreground: #333842;",
     "  --astro-feedback-danger-background: #3f0e10;",
     "  --astro-feedback-danger-text: #fecfcd;",
     "  --astro-feedback-danger-solid: #f4807f;",
@@ -1130,6 +1633,9 @@
     "  --astro-feedback-info-solid: #73a7fe;",
     "  --astro-feedback-info-on-solid: #1e2228;",
     "  --astro-overlay: rgba(0, 0, 0, 0.72);",
+    "  --astro-control-track: #868fa1;",
+    "  --astro-control-track-active: #498bfa;",
+    "  --astro-control-thumb: #ffffff;",
     "}",
     ""
   ],
@@ -1643,6 +2149,169 @@
         "$type": "color",
         "$value": "#000000"
       },
+      "gradient.sombrero": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#73a7fe",
+            "position": 0
+          },
+          {
+            "color": "#9bfb43",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.hoag": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#ffd688",
+            "position": 0
+          },
+          {
+            "color": "#fab907",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.pinwheel": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#868fa1",
+            "position": 0
+          },
+          {
+            "color": "#bfc6d3",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.blackHole": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#444b57",
+            "position": 0
+          },
+          {
+            "color": "#1e2228",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.milkyWay": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#498bfa",
+            "position": 0
+          },
+          {
+            "color": "#d18ad3",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.whirlpool": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#9bfb43",
+            "position": 0
+          },
+          {
+            "color": "#5ea503",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.nebulosa": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#d18ad3",
+            "position": 0
+          },
+          {
+            "color": "#00bec8",
+            "position": 0.5
+          },
+          {
+            "color": "#83e405",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.andromeda": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#f4807f",
+            "position": 0
+          },
+          {
+            "color": "#d18ad3",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.centaurus": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#d18ad3",
+            "position": 0
+          },
+          {
+            "color": "#844087",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.cartwheel": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#2f70dc",
+            "position": 0
+          },
+          {
+            "color": "#73a7fe",
+            "position": 1
+          }
+        ]
+      },
+      "gradient.mayall": {
+        "$type": "gradient",
+        "$value": [
+          {
+            "color": "#f4807f",
+            "position": 0
+          },
+          {
+            "color": "#df6162",
+            "position": 1
+          }
+        ]
+      },
+      "motion.duration.100": {
+        "$type": "duration",
+        "$value": "100ms"
+      },
+      "motion.duration.200": {
+        "$type": "duration",
+        "$value": "200ms"
+      },
+      "motion.duration.300": {
+        "$type": "duration",
+        "$value": "300ms"
+      },
+      "opacity.pressed": {
+        "$type": "number",
+        "$value": 0.7
+      },
       "radius.0": {
         "$type": "dimension",
         "$value": "0px"
@@ -1968,6 +2637,66 @@
           "lineHeight": 1.5,
           "letterSpacing": 0
         }
+      },
+      "textStyle.bodyLargeStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "18px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodyMediumStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "16px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodySmallStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "14px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.captionStrong": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "12px",
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.headingExtraLarge": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "40px",
+          "fontWeight": 700,
+          "lineHeight": 1.25,
+          "letterSpacing": 0
+        }
+      },
+      "textStyle.bodyExtraLarge": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Poppins",
+          "fontSize": "24px",
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "letterSpacing": 0
+        }
       }
     },
     "themes": {
@@ -1987,6 +2716,10 @@
         "theme.background.inverse": {
           "$type": "color",
           "$value": "#333842"
+        },
+        "theme.background.disabled": {
+          "$type": "color",
+          "$value": "#eaedf2"
         },
         "theme.text.primary": {
           "$type": "color",
@@ -2020,6 +2753,10 @@
           "$type": "color",
           "$value": "#2f70dc"
         },
+        "theme.border.disabled": {
+          "$type": "color",
+          "$value": "#d8dce5"
+        },
         "theme.action.background": {
           "$type": "color",
           "$value": "#2f70dc"
@@ -2035,6 +2772,90 @@
         "theme.action.text": {
           "$type": "color",
           "$value": "#ffffff"
+        },
+        "theme.action.foreground": {
+          "$type": "color",
+          "$value": "#1f59ba"
+        },
+        "theme.action.danger.background": {
+          "$type": "color",
+          "$value": "#c2454a"
+        },
+        "theme.action.danger.backgroundPressed": {
+          "$type": "color",
+          "$value": "#a13238"
+        },
+        "theme.action.danger.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#fef4f3"
+        },
+        "theme.action.danger.text": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "theme.action.danger.foreground": {
+          "$type": "color",
+          "$value": "#a13238"
+        },
+        "theme.action.success.background": {
+          "$type": "color",
+          "$value": "#3d6e01"
+        },
+        "theme.action.success.backgroundPressed": {
+          "$type": "color",
+          "$value": "#2e5700"
+        },
+        "theme.action.success.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#e9ffdc"
+        },
+        "theme.action.success.text": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "theme.action.success.foreground": {
+          "$type": "color",
+          "$value": "#3d6e01"
+        },
+        "theme.action.neutral.background": {
+          "$type": "color",
+          "$value": "#575f6e"
+        },
+        "theme.action.neutral.backgroundPressed": {
+          "$type": "color",
+          "$value": "#444b57"
+        },
+        "theme.action.neutral.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#f5f7f9"
+        },
+        "theme.action.neutral.text": {
+          "$type": "color",
+          "$value": "#ffffff"
+        },
+        "theme.action.neutral.foreground": {
+          "$type": "color",
+          "$value": "#575f6e"
+        },
+        "theme.action.inverse.background": {
+          "$type": "color",
+          "$value": "#f5f7f9"
+        },
+        "theme.action.inverse.backgroundPressed": {
+          "$type": "color",
+          "$value": "#d8dce5"
+        },
+        "theme.action.inverse.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#444b57"
+        },
+        "theme.action.inverse.text": {
+          "$type": "color",
+          "$value": "#1e2228"
+        },
+        "theme.action.inverse.foreground": {
+          "$type": "color",
+          "$value": "#f5f7f9"
         },
         "theme.feedback.danger.background": {
           "$type": "color",
@@ -2103,6 +2924,18 @@
         "theme.overlay": {
           "$type": "color",
           "$value": "rgba(0, 0, 0, 0.56)"
+        },
+        "theme.control.track": {
+          "$type": "color",
+          "$value": "#868fa1"
+        },
+        "theme.control.trackActive": {
+          "$type": "color",
+          "$value": "#2f70dc"
+        },
+        "theme.control.thumb": {
+          "$type": "color",
+          "$value": "#ffffff"
         }
       },
       "dark": {
@@ -2121,6 +2954,10 @@
         "theme.background.inverse": {
           "$type": "color",
           "$value": "#f5f7f9"
+        },
+        "theme.background.disabled": {
+          "$type": "color",
+          "$value": "#444b57"
         },
         "theme.text.primary": {
           "$type": "color",
@@ -2154,6 +2991,10 @@
           "$type": "color",
           "$value": "#73a7fe"
         },
+        "theme.border.disabled": {
+          "$type": "color",
+          "$value": "#444b57"
+        },
         "theme.action.background": {
           "$type": "color",
           "$value": "#73a7fe"
@@ -2169,6 +3010,90 @@
         "theme.action.text": {
           "$type": "color",
           "$value": "#1e2228"
+        },
+        "theme.action.foreground": {
+          "$type": "color",
+          "$value": "#a5c7fe"
+        },
+        "theme.action.danger.background": {
+          "$type": "color",
+          "$value": "#f4807f"
+        },
+        "theme.action.danger.backgroundPressed": {
+          "$type": "color",
+          "$value": "#ffadaa"
+        },
+        "theme.action.danger.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#3f0e10"
+        },
+        "theme.action.danger.text": {
+          "$type": "color",
+          "$value": "#1e2228"
+        },
+        "theme.action.danger.foreground": {
+          "$type": "color",
+          "$value": "#ffadaa"
+        },
+        "theme.action.success.background": {
+          "$type": "color",
+          "$value": "#6ec101"
+        },
+        "theme.action.success.backgroundPressed": {
+          "$type": "color",
+          "$value": "#83e405"
+        },
+        "theme.action.success.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#132801"
+        },
+        "theme.action.success.text": {
+          "$type": "color",
+          "$value": "#1e2228"
+        },
+        "theme.action.success.foreground": {
+          "$type": "color",
+          "$value": "#83e405"
+        },
+        "theme.action.neutral.background": {
+          "$type": "color",
+          "$value": "#bfc6d3"
+        },
+        "theme.action.neutral.backgroundPressed": {
+          "$type": "color",
+          "$value": "#d8dce5"
+        },
+        "theme.action.neutral.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#444b57"
+        },
+        "theme.action.neutral.text": {
+          "$type": "color",
+          "$value": "#1e2228"
+        },
+        "theme.action.neutral.foreground": {
+          "$type": "color",
+          "$value": "#bfc6d3"
+        },
+        "theme.action.inverse.background": {
+          "$type": "color",
+          "$value": "#333842"
+        },
+        "theme.action.inverse.backgroundPressed": {
+          "$type": "color",
+          "$value": "#575f6e"
+        },
+        "theme.action.inverse.backgroundSubtle": {
+          "$type": "color",
+          "$value": "#d8dce5"
+        },
+        "theme.action.inverse.text": {
+          "$type": "color",
+          "$value": "#f5f7f9"
+        },
+        "theme.action.inverse.foreground": {
+          "$type": "color",
+          "$value": "#333842"
         },
         "theme.feedback.danger.background": {
           "$type": "color",
@@ -2237,6 +3162,18 @@
         "theme.overlay": {
           "$type": "color",
           "$value": "rgba(0, 0, 0, 0.72)"
+        },
+        "theme.control.track": {
+          "$type": "color",
+          "$value": "#868fa1"
+        },
+        "theme.control.trackActive": {
+          "$type": "color",
+          "$value": "#498bfa"
+        },
+        "theme.control.thumb": {
+          "$type": "color",
+          "$value": "#ffffff"
         }
       }
     }

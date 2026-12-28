@@ -20,8 +20,8 @@ npm install @pedrohalmeida/astro-tokens
 
 | Import | For | Contents |
 |---|---|---|
-| `@pedrohalmeida/astro-tokens/native` | React Native | Unitless numbers, shadow props, text styles, themes |
-| `@pedrohalmeida/astro-tokens/web` | Web JavaScript and CSS-in-JS | Values with units, text styles, themes |
+| `@pedrohalmeida/astro-tokens/native` | React Native | Unitless numbers, shadow props, text styles, gradients, themes |
+| `@pedrohalmeida/astro-tokens/web` | Web JavaScript and CSS-in-JS | Values with units, text styles, gradients, themes |
 | `@pedrohalmeida/astro-tokens/css` | Web | CSS custom properties and text classes, light theme |
 | `@pedrohalmeida/astro-tokens/css/dark.css` | Web | Dark theme overrides |
 | `@pedrohalmeida/astro-tokens/tokens.json` | Tools | Resolved token values |
@@ -52,6 +52,18 @@ const title = { ...textStyles.headingMedium, color: theme.text.primary };
 
 `shadows` contains both the `shadow*` props with `elevation` and a `boxShadow` string. On React Native versions that support `boxShadow`, use one or the other, not both.
 
+Gradients, animation durations and the pressed opacity are the same in both themes:
+
+```js
+import { gradients, durations, opacity } from '@pedrohalmeida/astro-tokens/native';
+
+gradients.milkyWay; // { colors: ['#498bfa', '#d18ad3'], locations: [0, 1] }
+durations[200]; // 200, in milliseconds
+opacity.pressed; // 0.7
+```
+
+Gradients run from the bottom left to the top right. Disabled states use the `disabled` theme colors, not opacity.
+
 ### Web
 
 ```js
@@ -65,6 +77,19 @@ import '@pedrohalmeida/astro-tokens/css/dark.css'; // after the line above
   border: var(--astro-border-width-1) solid var(--astro-border-subtle);
   border-radius: var(--astro-radius-8);
   padding: var(--astro-size-16);
+}
+```
+
+Gradients, durations and opacity are also variables:
+
+```css
+.badge {
+  background: var(--astro-gradient-milky-way);
+  transition: opacity var(--astro-duration-200);
+}
+
+.badge:active {
+  opacity: var(--astro-opacity-pressed);
 }
 ```
 
@@ -96,7 +121,7 @@ For interactive conventional commit messages, use `npx git-cz` if available in y
 
 ## Preview
 
-`npm run preview` builds `site/index.html`, a page showing colors, typography, spacing, radius and shadows.
+`npm run preview` builds `site/index.html`, a page showing colors, gradients, typography, spacing, radius and shadows.
 
 ## Releases
 

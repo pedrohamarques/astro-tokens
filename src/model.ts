@@ -10,6 +10,8 @@ export type TextStyleValue = {
   letterSpacing: number;
 };
 
+export type GradientStop = { color: string; position: number };
+
 const byPath = (tokens: Token[], category: string) => tokens.filter((token) => token.path[0] === category);
 
 // Turns tokens into { name: value }, naming each one from its path after the category.
@@ -45,6 +47,9 @@ function createModel(tokens: Token[], themes: Record<string, Token[]>) {
     elevations: Object.fromEntries(
       byPath(tokens, 'shadow').map((token) => [token.path[1], token.$extensions!['astro.elevation'] as number])
     ),
+    gradients: group(tokens, 'gradient') as unknown as Record<string, GradientStop[]>,
+    durations: group(tokens, 'motion', 2) as Record<string, string>,
+    opacity: group(tokens, 'opacity') as unknown as Record<string, number>,
     font: {
       tokens: byPath(tokens, 'font'),
     },
