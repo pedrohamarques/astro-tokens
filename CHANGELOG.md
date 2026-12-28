@@ -1,5 +1,11 @@
 # @pedrohalmeida/astro-tokens
 
+## 0.2.1
+
+### Patch Changes
+
+- f5f5160: Update the installation instructions now that the package is published.
+
 ## 0.2.0
 
 ### Minor Changes
