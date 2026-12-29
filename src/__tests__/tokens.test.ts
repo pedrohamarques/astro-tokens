@@ -25,6 +25,12 @@ const VALIDATORS: Record<string, (value: unknown) => boolean> = {
       (stop) => isObject(stop) && (isColor(stop.color) || isReference(stop.color)) && typeof stop.position === 'number'
     ),
   duration: (value) => typeof value === 'string' && /^\d+ms$/.test(value),
+  // The x values are a point in time, so they stay between 0 and 1.
+  cubicBezier: (value) =>
+    Array.isArray(value) &&
+    value.length === 4 &&
+    value.every((point) => typeof point === 'number') &&
+    [value[0], value[2]].every((x) => x >= 0 && x <= 1),
   fontFamily: (value) => typeof value === 'string' && value.length > 0,
   fontWeight: (value) => Number.isInteger(value) && (value as number) >= 1 && (value as number) <= 1000,
   shadow: (value) =>

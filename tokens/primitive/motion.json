@@ -11,6 +11,21 @@
         "$value": "300ms"
       },
       "$type": "duration"
+    },
+    "easing": {
+      "standard": {
+        "$value": [0.2, 0, 0, 1],
+        "$description": "Moving or resizing an element that stays on screen"
+      },
+      "enter": {
+        "$value": [0, 0, 0.2, 1],
+        "$description": "An element that appears, which slows down as it arrives"
+      },
+      "exit": {
+        "$value": [0.4, 0, 1, 1],
+        "$description": "An element that leaves, which speeds up as it goes"
+      },
+      "$type": "cubicBezier"
     }
   }
 }

@@ -1,0 +1,20 @@
+{
+  "zIndex": {
+    "$type": "number",
+    "sticky": {
+      "$value": 100
+    },
+    "dropdown": {
+      "$value": 200
+    },
+    "modal": {
+      "$value": 300
+    },
+    "toast": {
+      "$value": 400
+    },
+    "tooltip": {
+      "$value": 500
+    }
+  }
+}
