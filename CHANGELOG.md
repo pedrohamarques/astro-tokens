@@ -1,5 +1,11 @@
 # @pedrohalmeida/astro-tokens
 
+## 0.4.0
+
+### Minor Changes
+
+- 014d2ee: Add `zIndex`, the stacking order of sticky elements, dropdowns, modals, toasts and tooltips, and `easing`, the `standard`, `enter` and `exit` curves. Both are exported by `./native` and `./web`, and as CSS variables.
+
 ## 0.3.0
 
 ### Minor Changes
