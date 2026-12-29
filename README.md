@@ -52,14 +52,16 @@ const title = { ...textStyles.headingMedium, color: theme.text.primary };
 
 `shadows` contains both the `shadow*` props with `elevation` and a `boxShadow` string. On React Native versions that support `boxShadow`, use one or the other, not both.
 
-Gradients, animation durations and the pressed opacity are the same in both themes:
+Gradients, motion, the pressed opacity and the stacking order are the same in both themes:
 
 ```js
-import { gradients, durations, opacity } from '@pedrohalmeida/astro-tokens/native';
+import { gradients, durations, easing, opacity, zIndex } from '@pedrohalmeida/astro-tokens/native';
 
 gradients.milkyWay; // { colors: ['#498bfa', '#d18ad3'], locations: [0, 1] }
 durations[200]; // 200, in milliseconds
+easing.enter; // [0, 0, 0.2, 1], for Easing.bezier(x1, y1, x2, y2)
 opacity.pressed; // 0.7
+zIndex.modal; // 300
 ```
 
 Gradients run from the bottom left to the top right. Disabled states use the `disabled` theme colors, not opacity.
@@ -80,12 +82,13 @@ import '@pedrohalmeida/astro-tokens/css/dark.css'; // after the line above
 }
 ```
 
-Gradients, durations and opacity are also variables:
+Gradients, durations, easing curves, opacity and the stacking order are also variables:
 
 ```css
 .badge {
   background: var(--astro-gradient-milky-way);
-  transition: opacity var(--astro-duration-200);
+  transition: opacity var(--astro-duration-200) var(--astro-easing-standard);
+  z-index: var(--astro-z-index-sticky);
 }
 
 .badge:active {

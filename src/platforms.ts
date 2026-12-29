@@ -70,7 +70,10 @@ function native(model: Model) {
       locations: stops.map((stop) => stop.position),
     })),
     durations: mapValues(model.durations, toNumber),
+    // The control points of a cubic Bezier curve: x1, y1, x2, y2.
+    easing: model.easing,
     opacity: model.opacity,
+    zIndex: model.zIndex,
     themes: model.themes,
   };
 }
@@ -106,7 +109,9 @@ function web(model: Model) {
         `linear-gradient(to top right, ${stops.map((stop) => `${stop.color} ${stop.position * 100}%`).join(', ')})`
     ),
     durations: model.durations,
+    easing: mapValues(model.easing, (points) => `cubic-bezier(${points.join(', ')})`),
     opacity: model.opacity,
+    zIndex: model.zIndex,
     themes: model.themes,
   };
 }
